@@ -22,6 +22,9 @@ output **predictable enough to ship into a real Unreal project**. Everything her
 | [`/implement`](skills/implement/SKILL.md) | any feature or fix: design → plan → build in the right layer → build + smoke → reviewer agent → report |
 | [`/quick-implement`](skills/quick-implement/SKILL.md) | a value, a line, a one-function fix: change, build, smoke if gameplay is touched, two-line report |
 | [`/playtest`](skills/playtest/SKILL.md) | Claude plays the build (autopilot run, screenshots, split screen) and logs what a player would feel; logs human notes; fixes a round |
+| [`/optimize-audio`](skills/optimize-audio/SKILL.md) | measures every sound (loudness, peaks, silence before cues, format) and cross-checks what the code plays against what exists; fixes into a review folder |
+| [`/optimize-code`](skills/optimize-code/SKILL.md) | Unreal Insights trace of a scripted run, one hotspot at a time, before/after numbers, smoke test unchanged |
+| `/code-review` (built in) + [`ue-cpp-reviewer`](agents/ue-cpp-reviewer.md) | Claude Code's review command, and an agent that applies this project's Unreal rules and verifies with a build |
 | [`build-and-smoke`](skills/build-and-smoke/SKILL.md) | after any C++ change: build, 43-check smoke test against a baseline, compare screenshots |
 | [`unreal-pipeline`](skills/unreal-pipeline/SKILL.md) | import art, rebuild the level from its layout tables |
 | [`blender-asset`](skills/blender-asset/SKILL.md) | create or vary an asset in the scripted Blender kit, render it for review first |

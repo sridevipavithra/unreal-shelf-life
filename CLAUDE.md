@@ -25,8 +25,10 @@ is built from code: Blender Python makes the art, editor Python imports it and b
 
 Work runs through skills (`.claude/skills/`): **`/implement`** (features: plan, build, verify, review, report),
 **`/quick-implement`** (one- or two-file tweaks), **`/playtest`** (Claude plays the build; log or fix a feedback
-round), plus `build-and-smoke`, `unreal-pipeline`, `blender-asset`, `audio-vo`, `visual-debugging`. The
-non-negotiables are in `.claude/rules/execution.md`.
+round), **`/optimize-audio`** (loudness, late cues, missing / orphaned sounds), **`/optimize-code`** (measure,
+fix one hotspot, prove it), plus `build-and-smoke`, `unreal-pipeline`, `blender-asset`, `audio-vo`, `visual-debugging`. Code review: Claude Code's
+built-in `/code-review`, plus the `ue-cpp-reviewer` agent for Unreal rules. The non-negotiables are in
+`.claude/rules/execution.md`.
 
 ## Rules
 
