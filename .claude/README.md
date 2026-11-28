@@ -9,7 +9,7 @@ output **predictable enough to ship into a real Unreal project**. Everything her
 | Piece | File | Purpose |
 |---|---|---|
 | Project memory | [`../CLAUDE.md`](../CLAUDE.md) | What the project is, commands, rules, and the gotchas that each cost real time once |
-| Execution rules | [`rules/execution.md`](rules/execution.md) | Always loaded: pick the right lane, read before writing, plan in three lines, done means verified, report with evidence |
+| Execution rules | [`rules/execution.md`](rules/execution.md) | Always loaded: facts not assumptions, confirm the design intent, pick the right lane, plan in three lines, done means verified, report with evidence |
 | Scoped rules | [`rules/unreal-cpp.md`](rules/unreal-cpp.md), [`rules/content-pipeline.md`](rules/content-pipeline.md) | Load only when Claude touches C++ or the art pipeline (`paths:` frontmatter) |
 | Skills | [`skills/`](skills/) | Step-by-step procedures Claude loads on demand (below) |
 | Subagents | [`agents/ue-cpp-reviewer.md`](agents/ue-cpp-reviewer.md), [`agents/playtest-triage.md`](agents/playtest-triage.md) | A reviewer that verifies with a build, a triager that turns playtest notes into backlog entries |
@@ -19,8 +19,9 @@ output **predictable enough to ship into a real Unreal project**. Everything her
 
 | Skill | When Claude uses it |
 |---|---|
-| [`/implement`](skills/implement/SKILL.md) | any feature or fix: design → plan → build in the right layer → build + smoke → reviewer agent → report |
-| [`/quick-implement`](skills/quick-implement/SKILL.md) | a value, a line, a one-function fix: change, build, smoke if gameplay is touched, two-line report |
+| [`/fix`](skills/fix/SKILL.md) | a bug, described in plain words (optionally with a suggested fix): reproduce → root cause with evidence → propose or check the fix → fix → prove it's gone |
+| [`/implement`](skills/implement/SKILL.md) | any feature: design → confirm the intent with the user → plan → build in the right layer → build + smoke → reviewer agent → report |
+| [`/quick-implement`](skills/quick-implement/SKILL.md) | a value, a line, a one-function change: one-line intent check, change, build, smoke if gameplay is touched, two-line report |
 | [`/playtest`](skills/playtest/SKILL.md) | Claude plays the build (autopilot run, screenshots, split screen) and logs what a player would feel; logs human notes; fixes a round |
 | [`/optimize-audio`](skills/optimize-audio/SKILL.md) | measures every sound (loudness, peaks, silence before cues, format) and cross-checks what the code plays against what exists; fixes into a review folder |
 | [`/optimize-code`](skills/optimize-code/SKILL.md) | Unreal Insights trace of a scripted run, one hotspot at a time, before/after numbers, smoke test unchanged |

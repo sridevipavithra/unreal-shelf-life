@@ -23,8 +23,9 @@ is built from code: Blender Python makes the art, editor Python imports it and b
 ./ShelfLife/Scripts/Run-SmokeTest.ps1           # 43 scripted checks + screenshots, diffed against the baseline
 ```
 
-Work runs through skills (`.claude/skills/`): **`/implement`** (features: plan, build, verify, review, report),
-**`/quick-implement`** (one- or two-file tweaks), **`/playtest`** (Claude plays the build; log or fix a feedback
+Work runs through skills (`.claude/skills/`): **`/fix`** (a bug: reproduce, root cause with evidence, fix, prove it),
+**`/implement`** (features: confirm the design intent, plan, build, verify, review, report),
+**`/quick-implement`** (one- or two-file tweaks, after a one-line intent check), **`/playtest`** (Claude plays the build; log or fix a feedback
 round), **`/optimize-audio`** (loudness, late cues, missing / orphaned sounds), **`/optimize-code`** (measure,
 fix one hotspot, prove it), plus `build-and-smoke`, `unreal-pipeline`, `blender-asset`, `audio-vo`, `visual-debugging`. Code review: Claude Code's
 built-in `/code-review`, plus the `ue-cpp-reviewer` agent for Unreal rules. The non-negotiables are in
@@ -32,6 +33,9 @@ built-in `/code-review`, plus the `ue-cpp-reviewer` agent for Unreal rules. The 
 
 ## Rules
 
+- **Facts, not assumptions.** Every claim about the code, the game or a bug's cause comes from something read, run
+  or measured here. Unknown = find out or ask. Never guess a value, a file, an engine behaviour or what the user meant.
+- **Confirm the design intent** with the user before building a feature or changing how the game plays.
 - **Verify, don't assume.** After any C++ change: build, then run the smoke test. A changed `[Smoke]` line is a
   regression unless the change was intended — then say so and save a new baseline (`-SaveBaseline`).
 - **Layering:** GameCore never includes ShelfLife headers; ShelfLife never includes ShelfLifeDev headers. Extend
