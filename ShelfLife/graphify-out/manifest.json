@@ -1,0 +1,2984 @@
+{
+  "Intermediate/Build/BuildRulesProjects/ShelfLifeModuleRules/ShelfLifeModuleRules.csproj": {
+    "mtime": 1795561783.4851227,
+    "seen": 1795627892.3338203,
+    "ast_hash": "dd20cd3c0df930fc42bf4cdab9d19179",
+    "semantic_hash": ""
+  },
+  "Intermediate/Build/BuildRules/ShelfLifeModuleRulesManifest.json": {
+    "mtime": 1795822452.9407635,
+    "seen": 1795825006.073965,
+    "ast_hash": "cf10acd02acff0ba6c8b8d73966afbc4",
+    "semantic_hash": ""
+  },
+  "Intermediate/Build/Win64/UnrealEditor/Inc/ShelfLife/UHT/ShelfLife.init.gen.cpp": {
+    "mtime": 1795822937.5486057,
+    "seen": 1795825006.073978,
+    "ast_hash": "cda88baa59aa81c622796e102845e1b3",
+    "semantic_hash": ""
+  },
+  "Intermediate/Build/Win64/UnrealEditor/Inc/ShelfLife/UHT/ShelfLifeClasses.h": {
+    "mtime": 1795577897.6547103,
+    "seen": 1795627892.3338244,
+    "ast_hash": "cd5661638c4a558f0ca149b4c140a761",
+    "semantic_hash": ""
+  },
+  "Intermediate/Build/Win64/x64/ShelfLifeEditor/Development/CoreUObject/SharedDefinitions.CoreUObject.Cpp20.h": {
+    "mtime": 1795561787.283473,
+    "seen": 1795627892.333839,
+    "ast_hash": "c8295c22e4065eeda132a34c4e66e2ce",
+    "semantic_hash": ""
+  },
+  "Intermediate/Build/Win64/x64/ShelfLifeEditor/Development/CoreUObject/SharedDefinitions.CoreUObject.RTTI.Cpp20.h": {
+    "mtime": 1795561787.2864761,
+    "seen": 1795627892.33384,
+    "ast_hash": "e614c1e22ea1b5a3d77535756a13c92f",
+    "semantic_hash": ""
+  },
+  "Intermediate/Build/Win64/x64/ShelfLifeEditor/Development/CoreUObject/SharedPCH.CoreUObject.Cpp20.cpp": {
+    "mtime": 1795561787.2844718,
+    "seen": 1795627892.3338408,
+    "ast_hash": "99954e174515aa591d761a03666eb202",
+    "semantic_hash": ""
+  },
+  "Intermediate/Build/Win64/x64/ShelfLifeEditor/Development/CoreUObject/SharedPCH.CoreUObject.Cpp20.h": {
+    "mtime": 1795561787.283473,
+    "seen": 1795627892.333842,
+    "ast_hash": "67bb51eb7917707ceb256cb874d68e56",
+    "semantic_hash": ""
+  },
+  "Intermediate/Build/Win64/x64/ShelfLifeEditor/Development/CoreUObject/SharedPCH.CoreUObject.RTTI.Cpp20.cpp": {
+    "mtime": 1795561787.2884762,
+    "seen": 1795627892.3338435,
+    "ast_hash": "7fd33ab7d30cd6a06b7c38da4b84145b",
+    "semantic_hash": ""
+  },
+  "Intermediate/Build/Win64/x64/ShelfLifeEditor/Development/CoreUObject/SharedPCH.CoreUObject.RTTI.Cpp20.h": {
+    "mtime": 1795561787.2874749,
+    "seen": 1795627892.3338442,
+    "ast_hash": "a39a8d5861f125434f122885e106917d",
+    "semantic_hash": ""
+  },
+  "Intermediate/Build/Win64/x64/ShelfLifeEditor/Development/Core/SharedDefinitions.Core.Cpp20.h": {
+    "mtime": 1795561787.2248871,
+    "seen": 1795627892.3338456,
+    "ast_hash": "2242f20968ab4ab0debcc921cff7e6f5",
+    "semantic_hash": ""
+  },
+  "Intermediate/Build/Win64/x64/ShelfLifeEditor/Development/Core/SharedPCH.Core.Cpp20.cpp": {
+    "mtime": 1795561787.2784727,
+    "seen": 1795627892.3338468,
+    "ast_hash": "43b4319e0ac60de8bba306ceae6c710d",
+    "semantic_hash": ""
+  },
+  "Intermediate/Build/Win64/x64/ShelfLifeEditor/Development/Core/SharedPCH.Core.Cpp20.h": {
+    "mtime": 1795561787.2268867,
+    "seen": 1795627892.3338478,
+    "ast_hash": "39cd85e725a6acb867b8b30bfa754068",
+    "semantic_hash": ""
+  },
+  "Intermediate/Build/Win64/x64/ShelfLifeEditor/Development/Engine/SharedDefinitions.Engine.Cpp20.h": {
+    "mtime": 1795561787.295477,
+    "seen": 1795627892.3338492,
+    "ast_hash": "bfdda8de9ef54958a08eb8092978499b",
+    "semantic_hash": ""
+  },
+  "Intermediate/Build/Win64/x64/ShelfLifeEditor/Development/Engine/SharedDefinitions.Engine.Project.ValApi.ValExpApi.Cpp20.h": {
+    "mtime": 1795561787.2999814,
+    "seen": 1795627892.3338501,
+    "ast_hash": "c0ce91f0087e84cc6b6694988956e7e2",
+    "semantic_hash": ""
+  },
+  "Intermediate/Build/Win64/x64/ShelfLifeEditor/Development/Engine/SharedPCH.Engine.Cpp20.cpp": {
+    "mtime": 1795561787.2964766,
+    "seen": 1795627892.333851,
+    "ast_hash": "25098bdc061d69b8178779214cb0460a",
+    "semantic_hash": ""
+  },
+  "Intermediate/Build/Win64/x64/ShelfLifeEditor/Development/Engine/SharedPCH.Engine.Cpp20.h": {
+    "mtime": 1795561787.2964766,
+    "seen": 1795627892.333852,
+    "ast_hash": "010a17898662b28cb24ba2ff51351be3",
+    "semantic_hash": ""
+  },
+  "Intermediate/Build/Win64/x64/ShelfLifeEditor/Development/Engine/SharedPCH.Engine.Project.ValApi.ValExpApi.Cpp20.cpp": {
+    "mtime": 1795561787.300987,
+    "seen": 1795627892.3338532,
+    "ast_hash": "d687d6594b77f9821ebb4865efe8715d",
+    "semantic_hash": ""
+  },
+  "Intermediate/Build/Win64/x64/ShelfLifeEditor/Development/Engine/SharedPCH.Engine.Project.ValApi.ValExpApi.Cpp20.h": {
+    "mtime": 1795561787.300987,
+    "seen": 1795627892.3338542,
+    "ast_hash": "77c3077dd34effebe357c79776916729",
+    "semantic_hash": ""
+  },
+  "Intermediate/Build/Win64/x64/ShelfLifeEditor/Development/Slate/SharedDefinitions.Slate.Cpp20.h": {
+    "mtime": 1795561787.2894764,
+    "seen": 1795627892.3338554,
+    "ast_hash": "9131f98c5e436945db09be5acd49f912",
+    "semantic_hash": ""
+  },
+  "Intermediate/Build/Win64/x64/ShelfLifeEditor/Development/Slate/SharedPCH.Slate.Cpp20.cpp": {
+    "mtime": 1795561787.2944767,
+    "seen": 1795627892.3338566,
+    "ast_hash": "2f5bdee15f8ab96c9647c697566dd398",
+    "semantic_hash": ""
+  },
+  "Intermediate/Build/Win64/x64/ShelfLifeEditor/Development/Slate/SharedPCH.Slate.Cpp20.h": {
+    "mtime": 1795561787.2894764,
+    "seen": 1795627892.3338575,
+    "ast_hash": "c4668cb2c9143d6a790fd36b8191d06b",
+    "semantic_hash": ""
+  },
+  "Intermediate/Build/Win64/x64/ShelfLifeEditor/Development/UnrealEd/SharedDefinitions.UnrealEd.Cpp20.h": {
+    "mtime": 1795561787.3019874,
+    "seen": 1795627892.3338585,
+    "ast_hash": "078e6fa16e51b92bd539e90a7f04135b",
+    "semantic_hash": ""
+  },
+  "Intermediate/Build/Win64/x64/ShelfLifeEditor/Development/UnrealEd/SharedDefinitions.UnrealEd.Project.ValApi.ValExpApi.Cpp20.h": {
+    "mtime": 1795561787.3419306,
+    "seen": 1795627892.3338597,
+    "ast_hash": "e61055dfefe4579cc74f416604192f5a",
+    "semantic_hash": ""
+  },
+  "Intermediate/Build/Win64/x64/ShelfLifeEditor/Development/UnrealEd/SharedDefinitions.UnrealEd.RTTI.Cpp20.h": {
+    "mtime": 1795561787.3039856,
+    "seen": 1795627892.3338606,
+    "ast_hash": "e4cb7a917413c92c14231a6e1d3891f4",
+    "semantic_hash": ""
+  },
+  "Intermediate/Build/Win64/x64/ShelfLifeEditor/Development/UnrealEd/SharedPCH.UnrealEd.Cpp20.cpp": {
+    "mtime": 1795561787.3039856,
+    "seen": 1795627892.3338616,
+    "ast_hash": "6e43c68568baacb21413be9470e942cf",
+    "semantic_hash": ""
+  },
+  "Intermediate/Build/Win64/x64/ShelfLifeEditor/Development/UnrealEd/SharedPCH.UnrealEd.Cpp20.h": {
+    "mtime": 1795561787.3029873,
+    "seen": 1795627892.3338625,
+    "ast_hash": "945ea518c5557a31c18fec33ae7ed64a",
+    "semantic_hash": ""
+  },
+  "Intermediate/Build/Win64/x64/ShelfLifeEditor/Development/UnrealEd/SharedPCH.UnrealEd.Project.ValApi.ValExpApi.Cpp20.cpp": {
+    "mtime": 1795561801.248816,
+    "seen": 1795627892.3338637,
+    "ast_hash": "fc576c098af32c5e62fd655de9a1ddd1",
+    "semantic_hash": ""
+  },
+  "Intermediate/Build/Win64/x64/ShelfLifeEditor/Development/UnrealEd/SharedPCH.UnrealEd.Project.ValApi.ValExpApi.Cpp20.h": {
+    "mtime": 1795561787.3419306,
+    "seen": 1795627892.3338647,
+    "ast_hash": "51afd0eafb1a77b89a61563f808e824f",
+    "semantic_hash": ""
+  },
+  "Intermediate/Build/Win64/x64/ShelfLifeEditor/Development/UnrealEd/SharedPCH.UnrealEd.Project.ValApi.ValExpApi.Cpp20.h.dep.json": {
+    "mtime": 1795561825.8822844,
+    "seen": 1795627892.3338666,
+    "ast_hash": "4696ab66cb84f4f4085b02e3ce809727",
+    "semantic_hash": ""
+  },
+  "Intermediate/Build/Win64/x64/ShelfLifeEditor/Development/UnrealEd/SharedPCH.UnrealEd.RTTI.Cpp20.cpp": {
+    "mtime": 1795561787.3059857,
+    "seen": 1795627892.3338675,
+    "ast_hash": "8ee92e8b4ad740bfa68df7fbadafe4d4",
+    "semantic_hash": ""
+  },
+  "Intermediate/Build/Win64/x64/ShelfLifeEditor/Development/UnrealEd/SharedPCH.UnrealEd.RTTI.Cpp20.h": {
+    "mtime": 1795561787.3049877,
+    "seen": 1795627892.3338683,
+    "ast_hash": "e3e5c7fd8cfff178123882ae0ed2b1e9",
+    "semantic_hash": ""
+  },
+  "Intermediate/Build/Win64/x64/UnrealEditor/Development/ShelfLife/Definitions.ShelfLife.h": {
+    "mtime": 1795820848.8799992,
+    "seen": 1795820970.4695818,
+    "ast_hash": "d826f1b8acf16ecf81b8c9e168588dea",
+    "semantic_hash": ""
+  },
+  "Intermediate/Build/Win64/x64/UnrealEditor/Development/ShelfLife/LiveCodingInfo.json": {
+    "mtime": 1795824901.6894863,
+    "seen": 1795825006.076639,
+    "ast_hash": "a3942a3ef02b357f28c5fd1edda3e35f",
+    "semantic_hash": ""
+  },
+  "Intermediate/Build/Win64/x64/UnrealEditor/Development/ShelfLife/Module.ShelfLife.gen.cpp": {
+    "mtime": 1795824753.8829696,
+    "seen": 1795825006.0766428,
+    "ast_hash": "ea182a3b4ab485293e46f3c16a929d1a",
+    "semantic_hash": ""
+  },
+  "Intermediate/Build/Win64/x64/UnrealEditor/Development/ShelfLife/Module.ShelfLife.gen.cpp.dep.json": {
+    "mtime": 1795824776.1641865,
+    "seen": 1795825006.0766444,
+    "ast_hash": "396aeaa66d7ea77886933f416c9080a6",
+    "semantic_hash": ""
+  },
+  "Intermediate/Build/Win64/x64/UnrealEditor/Development/ShelfLife/PerModuleInline.gen.cpp": {
+    "mtime": 1795561801.2518158,
+    "seen": 1795627892.3338737,
+    "ast_hash": "5d6e07170664982b5c7edb34f90b753d",
+    "semantic_hash": ""
+  },
+  "Intermediate/Build/Win64/x64/UnrealEditor/Development/ShelfLife/PerModuleInline.gen.cpp.dep.json": {
+    "mtime": 1795824771.3507519,
+    "seen": 1795825006.0767615,
+    "ast_hash": "2feca2a78ddbc0fe781cc233e1979da0",
+    "semantic_hash": ""
+  },
+  "Intermediate/Build/Win64/x64/UnrealEditor/Development/ShelfLife/ShelfLife.cpp.dep.json": {
+    "mtime": 1795820863.8761356,
+    "seen": 1795820970.4696646,
+    "ast_hash": "40e8a053f22867121a0c736b69c67d22",
+    "semantic_hash": ""
+  },
+  "Intermediate/Build/Win64/x64/UnrealEditor/Development/ShelfLife/ShelfLifeCoop.cpp.dep.json": {
+    "mtime": 1795820884.2813423,
+    "seen": 1795820970.4696667,
+    "ast_hash": "37f77ed18244f3965347b474300bafec",
+    "semantic_hash": ""
+  },
+  "Intermediate/Build/Win64/x64/UnrealEditor/Development/ShelfLife/ShelfLifeEditorLibrary.cpp.dep.json": {
+    "mtime": 1795667574.1268697,
+    "seen": 1795820970.4696686,
+    "ast_hash": "0056d33d4b163d65aff77099d6977cd1",
+    "semantic_hash": ""
+  },
+  "Intermediate/Build/Win64/x64/UnrealEditor/Development/ShelfLife/ShelfLifeFX.cpp.dep.json": {
+    "mtime": 1795824917.8813941,
+    "seen": 1795825006.0772562,
+    "ast_hash": "c2f70dc684491076274fb27d5a909e9f",
+    "semantic_hash": ""
+  },
+  "Intermediate/Build/Win64/x64/UnrealEditor/Development/ShelfLife/ShelfLifeGameplay.cpp.dep.json": {
+    "mtime": 1795820866.9441118,
+    "seen": 1795820970.4696708,
+    "ast_hash": "dacdaeab96915d3594ea8732a7443bbd",
+    "semantic_hash": ""
+  },
+  "Intermediate/Build/Win64/x64/UnrealEditor/Development/ShelfLife/ShelfLifeSwingingProp.cpp.dep.json": {
+    "mtime": 1795667580.6349373,
+    "seen": 1795820970.4696715,
+    "ast_hash": "d9a010509e303725c36137c7b0213084",
+    "semantic_hash": ""
+  },
+  "Intermediate/Build/Win64/x64/UnrealEditor/Development/ShelfLife/ShelfLifeToys.cpp.dep.json": {
+    "mtime": 1795820883.030205,
+    "seen": 1795820970.4696722,
+    "ast_hash": "34a90df6a23b0b81fba14e318af787b9",
+    "semantic_hash": ""
+  },
+  "Intermediate/ProjectFiles/.Rider/root.json": {
+    "mtime": 1795739205.8058095,
+    "seen": 1795820970.4696732,
+    "ast_hash": "ec668e25e2d8dc25a2bb870d8c7f1afe",
+    "semantic_hash": ""
+  },
+  "Intermediate/TargetInfo.Engine.json": {
+    "mtime": 1795739190.862473,
+    "seen": 1795820970.4696739,
+    "ast_hash": "7a6062fcc913fb4f7c7aee47ed37b3df",
+    "semantic_hash": ""
+  },
+  "Intermediate/TargetInfo.ShelfLife.json": {
+    "mtime": 1795739191.6179192,
+    "seen": 1795820970.469675,
+    "ast_hash": "c3bd452f6d67ccf8de3b41edde6b07a2",
+    "semantic_hash": ""
+  },
+  "Intermediate/TargetInfo.json": {
+    "mtime": 1795739217.1892986,
+    "seen": 1795820970.4696758,
+    "ast_hash": "3e7733e5abc5363be2ffcb8540289623",
+    "semantic_hash": ""
+  },
+  "Saved/Autosaves/PackageRestoreData.json": {
+    "mtime": 1795818855.6449707,
+    "seen": 1795820970.4697554,
+    "ast_hash": "c64929eb22596d00594ac4ca25e1c7b7",
+    "semantic_hash": ""
+  },
+  "Saved/Config/WorldState/24679634.json": {
+    "mtime": 1795818328.620726,
+    "seen": 1795820970.4697685,
+    "ast_hash": "638734d76ba506fe28b9319f277de77e",
+    "semantic_hash": ""
+  },
+  "Saved/Config/WorldState/2643822540.json": {
+    "mtime": 1795581371.5016766,
+    "seen": 1795627892.3338897,
+    "ast_hash": "9ee0b91475620da193f0c2185e71005e",
+    "semantic_hash": ""
+  },
+  "Saved/Config/WorldState/3776242300.json": {
+    "mtime": 1795724752.5502608,
+    "seen": 1795820970.469849,
+    "ast_hash": "98b399cd7c59838607951b88b84ae4c0",
+    "semantic_hash": ""
+  },
+  "Saved/Logs/AutoSDKInfo.json": {
+    "mtime": 1795831217.4560769,
+    "seen": 1795831441.5511122,
+    "ast_hash": "beb8ecd45b0b06f7620a49660e01ad3f",
+    "semantic_hash": ""
+  },
+  "Saved/SourceControl/UncontrolledChangelists.json": {
+    "mtime": 1795817524.7723606,
+    "seen": 1795820970.4698555,
+    "ast_hash": "9bbd6c6974d8647c0ad007af816a4292",
+    "semantic_hash": ""
+  },
+  "ShelfLife.sln": {
+    "mtime": 1795561789.360495,
+    "seen": 1795627892.3339007,
+    "ast_hash": "dee1d19073a32bc3340e6eeaed3c4e70",
+    "semantic_hash": ""
+  },
+  "ShelfLife.slnx": {
+    "mtime": 1795561789.360495,
+    "seen": 1795627892.333902,
+    "ast_hash": "5a279c696196f80acb488e4974ecec57",
+    "semantic_hash": ""
+  },
+  "Source/ShelfLife.Target.cs": {
+    "mtime": 1795561716.6252358,
+    "seen": 1795627892.3339028,
+    "ast_hash": "e6efb0bd5c0b722ac1059b23ebd731d2",
+    "semantic_hash": ""
+  },
+  "Source/ShelfLifeEditor.Target.cs": {
+    "mtime": 1795561716.735463,
+    "seen": 1795627892.3339038,
+    "ast_hash": "7d8c578606264520ff6a5f01af62d4be",
+    "semantic_hash": ""
+  },
+  "Source/ShelfLife/ShelfLife.Build.cs": {
+    "mtime": 1795820818.5524716,
+    "seen": 1795820970.4701557,
+    "ast_hash": "6a92957de4149be9da7ea7fd2e1a5dd3",
+    "semantic_hash": ""
+  },
+  "Intermediate/PipInstall/extra_urls.txt": {
+    "mtime": 1795831221.6169314,
+    "seen": 1795831441.5589464,
+    "ast_hash": "d41d8cd98f00b204e9800998ecf8427e",
+    "semantic_hash": ""
+  },
+  "Saved/Logs/AutoSDKInfo.txt": {
+    "mtime": 1795831217.4560769,
+    "seen": 1795831441.5589483,
+    "ast_hash": "69d4a9b2f447b1e28bec55e0f5d3c947",
+    "semantic_hash": ""
+  },
+  "Saved/ShaderDebugInfo/PCD3D_SM6/WorldGridMaterial_67bacdd81a65e5e9/Default/DDCKey-Editor.txt": {
+    "mtime": 1795831219.9074905,
+    "seen": 1795831441.558952,
+    "ast_hash": "0c3a9f257f5c23924ffcb1619673bbff",
+    "semantic_hash": ""
+  },
+  "Saved/Smoke/00_intro.png": {
+    "mtime": 1795831232.9458718,
+    "seen": 1795831441.5634189,
+    "ast_hash": "e9fc231aadabe80ce53913dfc1f8767f",
+    "semantic_hash": ""
+  },
+  "Saved/Smoke/01_player_view.png": {
+    "mtime": 1795831233.387687,
+    "seen": 1795831441.5634227,
+    "ast_hash": "02332006dbf96f43e746d276ab26c21f",
+    "semantic_hash": ""
+  },
+  "Saved/Smoke/01b_dialogue_hud.png": {
+    "mtime": 1795831233.7948442,
+    "seen": 1795831441.563424,
+    "ast_hash": "78b650a6035ac9dfeb04f793d359a696",
+    "semantic_hash": ""
+  },
+  "Saved/Smoke/02_overview.png": {
+    "mtime": 1795831233.6835568,
+    "seen": 1795831441.563425,
+    "ast_hash": "4b3b000510b819be515bbd873f10bae9",
+    "semantic_hash": ""
+  },
+  "Saved/Smoke/03_toys.png": {
+    "mtime": 1795831234.6838772,
+    "seen": 1795831441.5634258,
+    "ast_hash": "900c3d50e15d7bf8923be1e0e9a6b807",
+    "semantic_hash": ""
+  },
+  "Saved/Smoke/04_carry.png": {
+    "mtime": 1795831235.9926987,
+    "seen": 1795831441.5634267,
+    "ast_hash": "95a0b6b3d7b5a7e5ed9597541b35a89e",
+    "semantic_hash": ""
+  },
+  "Saved/Smoke/05_timelock.png": {
+    "mtime": 1795831237.3754327,
+    "seen": 1795831441.563428,
+    "ast_hash": "4bd7c4ae1dce9bb637faf2fc0e11e619",
+    "semantic_hash": ""
+  },
+  "Saved/Smoke/06_rewind.png": {
+    "mtime": 1795831239.2591317,
+    "seen": 1795831441.5634289,
+    "ast_hash": "601cb53419d2b9ed22559e62dab69618",
+    "semantic_hash": ""
+  },
+  "Saved/Smoke/07_stomp.png": {
+    "mtime": 1795831240.9099636,
+    "seen": 1795831441.56343,
+    "ast_hash": "77079abd1e1d965bb9f64dc9b8cabfec",
+    "semantic_hash": ""
+  },
+  "Saved/Smoke/08_decoy.png": {
+    "mtime": 1795831242.5810997,
+    "seen": 1795831441.5634315,
+    "ast_hash": "a0eb33f13a59707b05f2c85afbeb137e",
+    "semantic_hash": ""
+  },
+  "Saved/Smoke/09_dodge.png": {
+    "mtime": 1795831243.1113195,
+    "seen": 1795831441.5634325,
+    "ast_hash": "1e669e56be8c7ce78064e6b6d715256c",
+    "semantic_hash": ""
+  },
+  "Saved/Smoke/10_puzzle.png": {
+    "mtime": 1795831244.1826477,
+    "seen": 1795831441.5634334,
+    "ast_hash": "0e5de82f8be9bab785e9a374c56f2ae8",
+    "semantic_hash": ""
+  },
+  "Saved/Smoke/11_escape.png": {
+    "mtime": 1795831245.5855055,
+    "seen": 1795831441.5634346,
+    "ast_hash": "ea3238721e44da71424150f70c201c10",
+    "semantic_hash": ""
+  },
+  "Saved/Smoke/12_gravity.png": {
+    "mtime": 1795831247.3815587,
+    "seen": 1795831441.5634356,
+    "ast_hash": "f838230f000195b0fcadf2bcd928797c",
+    "semantic_hash": ""
+  },
+  "Saved/Smoke/12b_puck.png": {
+    "mtime": 1795831247.7438989,
+    "seen": 1795831441.5634363,
+    "ast_hash": "0447c0c559e74902f5ef4832a354106e",
+    "semantic_hash": ""
+  },
+  "Saved/Smoke/15_split.png": {
+    "mtime": 1795831251.6954923,
+    "seen": 1795831441.563441,
+    "ast_hash": "57b1f2228fb924916cc6eee5c344f844",
+    "semantic_hash": ""
+  },
+  "Saved/Smoke/16_split_nofx.png": {
+    "mtime": 1795831253.1900074,
+    "seen": 1795831441.5634427,
+    "ast_hash": "8fec05744cb26b97c4f13cc02b714127",
+    "semantic_hash": ""
+  },
+  "Saved/Smoke/17_split_nopp.png": {
+    "mtime": 1795831254.6925156,
+    "seen": 1795831441.5634437,
+    "ast_hash": "66c2c7b89b0b66f054afc37a094597a9",
+    "semantic_hash": ""
+  },
+  "Content/Movies/LookAtPOI/V_LookAtPOI__GesturesInfo.mp4": {
+    "mtime": 1794452595.6624534,
+    "seen": 1795627892.3339572,
+    "ast_hash": "033b6ec3fe1b1f151981cb6180857cbf",
+    "semantic_hash": ""
+  },
+  "Content/Movies/LookAtPOI/V_LookAtPOI__LoopsInfo.mp4": {
+    "mtime": 1794452597.9605775,
+    "seen": 1795627892.3339581,
+    "ast_hash": "8b0f5cd2043ae319c6a397e0871643bc",
+    "semantic_hash": ""
+  },
+  "Content/Movies/LookAtPOI/V_LookAtPOI__PatrolInfo.mp4": {
+    "mtime": 1794452600.0500994,
+    "seen": 1795627892.333959,
+    "ast_hash": "d4c5b8229f0fa8586d5bb1ec367d4222",
+    "semantic_hash": ""
+  },
+  "Intermediate/Build/Win64/x64/UnrealEditor/Development/ShelfLife/ShelfLifeBeats.cpp.dep.json": {
+    "mtime": 1795820865.3395398,
+    "seen": 1795820970.4696658,
+    "ast_hash": "0329f7891ca80a1f82183087eafdac4e",
+    "semantic_hash": ""
+  },
+  "Intermediate/Build/Win64/x64/UnrealEditor/Development/ShelfLife/ShelfLifeDemo.cpp.dep.json": {
+    "mtime": 1795820866.1583047,
+    "seen": 1795820970.469668,
+    "ast_hash": "64337f03a54125d2f4e36eba0e42b161",
+    "semantic_hash": ""
+  },
+  "Plugins/GameCore/Intermediate/Build/Win64/UnrealEditor/Inc/GameCoreEditor/UHT/GameCoreEditor.init.gen.cpp": {
+    "mtime": 1795820853.3145952,
+    "seen": 1795820970.4696767,
+    "ast_hash": "f39bc5fcb7645f8239951a00b6325b22",
+    "semantic_hash": ""
+  },
+  "Plugins/GameCore/Intermediate/Build/Win64/UnrealEditor/Inc/GameCoreEditor/UHT/GameCoreEditorClasses.h": {
+    "mtime": 1795820853.3135946,
+    "seen": 1795820970.4696777,
+    "ast_hash": "cd5661638c4a558f0ca149b4c140a761",
+    "semantic_hash": ""
+  },
+  "Plugins/GameCore/Intermediate/Build/Win64/UnrealEditor/Inc/GameCoreEditor/UHT/GameCoreEditorLibrary.gen.cpp": {
+    "mtime": 1795820853.3095884,
+    "seen": 1795820970.4696784,
+    "ast_hash": "96d91947ea1925d1dbe6b5e5c36f7c31",
+    "semantic_hash": ""
+  },
+  "Plugins/GameCore/Intermediate/Build/Win64/UnrealEditor/Inc/GameCoreEditor/UHT/GameCoreEditorLibrary.generated.h": {
+    "mtime": 1795820853.3070827,
+    "seen": 1795820970.469679,
+    "ast_hash": "df8d1551cce354a5f25b602fa4111890",
+    "semantic_hash": ""
+  },
+  "Plugins/GameCore/Intermediate/Build/Win64/UnrealEditor/Inc/GameCore/UHT/AfterimageActor.gen.cpp": {
+    "mtime": 1795820853.3491116,
+    "seen": 1795820970.4696803,
+    "ast_hash": "69692676c8680894b679e93e741c06fc",
+    "semantic_hash": ""
+  },
+  "Plugins/GameCore/Intermediate/Build/Win64/UnrealEditor/Inc/GameCore/UHT/AfterimageActor.generated.h": {
+    "mtime": 1795820853.3481119,
+    "seen": 1795820970.4696817,
+    "ast_hash": "69d1172764e34f7b868cf1de044b882c",
+    "semantic_hash": ""
+  },
+  "Plugins/GameCore/Intermediate/Build/Win64/UnrealEditor/Inc/GameCore/UHT/AlertBubbleComponent.gen.cpp": {
+    "mtime": 1795820853.3788066,
+    "seen": 1795820970.4696822,
+    "ast_hash": "a94af88fcb58bcbdf1cca11ce6062658",
+    "semantic_hash": ""
+  },
+  "Plugins/GameCore/Intermediate/Build/Win64/UnrealEditor/Inc/GameCore/UHT/AlertBubbleComponent.generated.h": {
+    "mtime": 1795820853.3788066,
+    "seen": 1795820970.469683,
+    "ast_hash": "ae120cb9bc1b759c03d1c2d795018d68",
+    "semantic_hash": ""
+  },
+  "Plugins/GameCore/Intermediate/Build/Win64/UnrealEditor/Inc/GameCore/UHT/GameCore.init.gen.cpp": {
+    "mtime": 1795820853.379806,
+    "seen": 1795820970.4696836,
+    "ast_hash": "5d8c9691e1dffb5812495d9b49261f0a",
+    "semantic_hash": ""
+  },
+  "Plugins/GameCore/Intermediate/Build/Win64/UnrealEditor/Inc/GameCore/UHT/GameCoreClasses.h": {
+    "mtime": 1795820853.379806,
+    "seen": 1795820970.4696841,
+    "ast_hash": "cd5661638c4a558f0ca149b4c140a761",
+    "semantic_hash": ""
+  },
+  "Plugins/GameCore/Intermediate/Build/Win64/UnrealEditor/Inc/GameCore/UHT/GameCoreSettings.gen.cpp": {
+    "mtime": 1795820853.3135946,
+    "seen": 1795820970.4696853,
+    "ast_hash": "aaa80c7ca350d8385454ca231d28f58e",
+    "semantic_hash": ""
+  },
+  "Plugins/GameCore/Intermediate/Build/Win64/UnrealEditor/Inc/GameCore/UHT/GameCoreSettings.generated.h": {
+    "mtime": 1795820853.3070827,
+    "seen": 1795820970.469686,
+    "ast_hash": "8e4b894443742c0aba7ee02eb1c63cfe",
+    "semantic_hash": ""
+  },
+  "Plugins/GameCore/Intermediate/Build/Win64/UnrealEditor/Inc/GameCore/UHT/IconLibrary.gen.cpp": {
+    "mtime": 1795820853.3155954,
+    "seen": 1795820970.4696867,
+    "ast_hash": "d9732d6a97d95332bd0344cb66e25f5a",
+    "semantic_hash": ""
+  },
+  "Plugins/GameCore/Intermediate/Build/Win64/UnrealEditor/Inc/GameCore/UHT/IconLibrary.generated.h": {
+    "mtime": 1795820853.3145952,
+    "seen": 1795820970.4696872,
+    "ast_hash": "73549f7711c4772e07f31ce7fe0b082a",
+    "semantic_hash": ""
+  },
+  "Plugins/GameCore/Intermediate/Build/Win64/UnrealEditor/Inc/GameCore/UHT/ParticleBurstActor.gen.cpp": {
+    "mtime": 1795820853.347111,
+    "seen": 1795820970.4696884,
+    "ast_hash": "aab1cf58e6e84871faccd43c33001d51",
+    "semantic_hash": ""
+  },
+  "Plugins/GameCore/Intermediate/Build/Win64/UnrealEditor/Inc/GameCore/UHT/ParticleBurstActor.generated.h": {
+    "mtime": 1795820853.346111,
+    "seen": 1795820970.469689,
+    "ast_hash": "c37ab0f2e39e060bbc7d0f9cd24ea3d2",
+    "semantic_hash": ""
+  },
+  "Plugins/GameCore/Intermediate/Build/Win64/UnrealEditor/Inc/GameCore/UHT/RetargetPoseAnimInstance.gen.cpp": {
+    "mtime": 1795820853.3722901,
+    "seen": 1795820970.4696896,
+    "ast_hash": "6af62f40319b625ccda831f9da7c49f1",
+    "semantic_hash": ""
+  },
+  "Plugins/GameCore/Intermediate/Build/Win64/UnrealEditor/Inc/GameCore/UHT/RetargetPoseAnimInstance.generated.h": {
+    "mtime": 1795820853.3716693,
+    "seen": 1795820970.46969,
+    "ast_hash": "bb3a71222885812614a785644c294fd1",
+    "semantic_hash": ""
+  },
+  "Plugins/GameCore/Intermediate/Build/Win64/UnrealEditor/Inc/GameCore/UHT/RetargetedVisualLibrary.gen.cpp": {
+    "mtime": 1795820853.3235953,
+    "seen": 1795820970.4696908,
+    "ast_hash": "9197ab86a82d4c27f3ae374d469344e0",
+    "semantic_hash": ""
+  },
+  "Plugins/GameCore/Intermediate/Build/Win64/UnrealEditor/Inc/GameCore/UHT/RetargetedVisualLibrary.generated.h": {
+    "mtime": 1795820853.3225951,
+    "seen": 1795820970.4696918,
+    "ast_hash": "08361ff835bd06dfda9e56d81c00bf84",
+    "semantic_hash": ""
+  },
+  "Plugins/GameCore/Intermediate/Build/Win64/UnrealEditor/Inc/GameCore/UHT/RewindComponent.gen.cpp": {
+    "mtime": 1795820853.3235953,
+    "seen": 1795820970.4696925,
+    "ast_hash": "b10304e53731557a2c7377db29b7220e",
+    "semantic_hash": ""
+  },
+  "Plugins/GameCore/Intermediate/Build/Win64/UnrealEditor/Inc/GameCore/UHT/RewindComponent.generated.h": {
+    "mtime": 1795820853.3235953,
+    "seen": 1795820970.469693,
+    "ast_hash": "a176e748dd814c0c39515349a92e4c7b",
+    "semantic_hash": ""
+  },
+  "Plugins/GameCore/Intermediate/Build/Win64/UnrealEditor/Inc/GameCore/UHT/RingPulseActor.gen.cpp": {
+    "mtime": 1795820853.3441114,
+    "seen": 1795820970.4696937,
+    "ast_hash": "817a6247b0eec4dcbba2a8b377ebe0e6",
+    "semantic_hash": ""
+  },
+  "Plugins/GameCore/Intermediate/Build/Win64/UnrealEditor/Inc/GameCore/UHT/RingPulseActor.generated.h": {
+    "mtime": 1795820853.3431108,
+    "seen": 1795820970.4696944,
+    "ast_hash": "d6d620bc997c13be40eaf4397a89209d",
+    "semantic_hash": ""
+  },
+  "Plugins/GameCore/Intermediate/Build/Win64/UnrealEditor/Inc/GameCore/UHT/ScreenEffectsCameraModifier.gen.cpp": {
+    "mtime": 1795820853.3305998,
+    "seen": 1795820970.469695,
+    "ast_hash": "55f64426370c0f302d533fe4ff5a1b47",
+    "semantic_hash": ""
+  },
+  "Plugins/GameCore/Intermediate/Build/Win64/UnrealEditor/Inc/GameCore/UHT/ScreenEffectsCameraModifier.generated.h": {
+    "mtime": 1795820853.3296003,
+    "seen": 1795820970.4696958,
+    "ast_hash": "474cb42e33cb8269fddf109a769bf5a9",
+    "semantic_hash": ""
+  },
+  "Plugins/GameCore/Intermediate/Build/Win64/UnrealEditor/Inc/GameCore/UHT/ScreenEffectsSubsystem.gen.cpp": {
+    "mtime": 1795820853.3406,
+    "seen": 1795820970.4696965,
+    "ast_hash": "bb13d894d87d9d1c3689a2c682503cc5",
+    "semantic_hash": ""
+  },
+  "Plugins/GameCore/Intermediate/Build/Win64/UnrealEditor/Inc/GameCore/UHT/ScreenEffectsSubsystem.generated.h": {
+    "mtime": 1795820853.3406,
+    "seen": 1795820970.4696972,
+    "ast_hash": "85abfd5be4b47f32a2f250696f41754b",
+    "semantic_hash": ""
+  },
+  "Plugins/GameCore/Intermediate/Build/Win64/UnrealEditor/Inc/GameCore/UHT/SoundLibrary.gen.cpp": {
+    "mtime": 1795820853.3225951,
+    "seen": 1795820970.469698,
+    "ast_hash": "451e30a54a0ad469fd3a27d798d4d5b8",
+    "semantic_hash": ""
+  },
+  "Plugins/GameCore/Intermediate/Build/Win64/UnrealEditor/Inc/GameCore/UHT/SoundLibrary.generated.h": {
+    "mtime": 1795820853.3215954,
+    "seen": 1795820970.469699,
+    "ast_hash": "5c77ba8bb1f05e2bc566e3493c7f4b64",
+    "semantic_hash": ""
+  },
+  "Plugins/GameCore/Intermediate/Build/Win64/UnrealEditor/Inc/GameCore/UHT/SwingingPropActor.gen.cpp": {
+    "mtime": 1795820853.3481119,
+    "seen": 1795820970.4696994,
+    "ast_hash": "9b1bb3e4195585af287ff9b5274d634f",
+    "semantic_hash": ""
+  },
+  "Plugins/GameCore/Intermediate/Build/Win64/UnrealEditor/Inc/GameCore/UHT/SwingingPropActor.generated.h": {
+    "mtime": 1795820853.347111,
+    "seen": 1795820970.4697,
+    "ast_hash": "e9d1b0249b3deb31ad80df4f2c5e3bf5",
+    "semantic_hash": ""
+  },
+  "Plugins/GameCore/Intermediate/Build/Win64/UnrealEditor/Inc/GameCore/UHT/TimeLockSubsystem.gen.cpp": {
+    "mtime": 1795820853.3406,
+    "seen": 1795820970.4697006,
+    "ast_hash": "89f4de02d272cbfeb1730697a94cde32",
+    "semantic_hash": ""
+  },
+  "Plugins/GameCore/Intermediate/Build/Win64/UnrealEditor/Inc/GameCore/UHT/TimeLockSubsystem.generated.h": {
+    "mtime": 1795820853.339599,
+    "seen": 1795820970.4697013,
+    "ast_hash": "7e5419c2c0f0f63639f92e8870e556c9",
+    "semantic_hash": ""
+  },
+  "Plugins/GameCore/Intermediate/Build/Win64/UnrealEditor/Inc/GameCore/UHT/TimeLockable.gen.cpp": {
+    "mtime": 1795820853.3095884,
+    "seen": 1795820970.4697022,
+    "ast_hash": "9fd50227e9abe9343a1c99d4a549d822",
+    "semantic_hash": ""
+  },
+  "Plugins/GameCore/Intermediate/Build/Win64/UnrealEditor/Inc/GameCore/UHT/TimeLockable.generated.h": {
+    "mtime": 1795820853.3070827,
+    "seen": 1795820970.4697027,
+    "ast_hash": "18c0d3681a6f08a230ab49e43b46738d",
+    "semantic_hash": ""
+  },
+  "Plugins/GameCore/Intermediate/Build/Win64/UnrealEditor/Inc/GameCore/UHT/VisionConeComponent.gen.cpp": {
+    "mtime": 1795820853.3752956,
+    "seen": 1795820970.4697037,
+    "ast_hash": "0bf5dcdcb2a81d8135d0b77b48cf03bb",
+    "semantic_hash": ""
+  },
+  "Plugins/GameCore/Intermediate/Build/Win64/UnrealEditor/Inc/GameCore/UHT/VisionConeComponent.generated.h": {
+    "mtime": 1795820853.3752956,
+    "seen": 1795820970.4697044,
+    "ast_hash": "ba5e44c2f643fa1d6fc4a470119c0a74",
+    "semantic_hash": ""
+  },
+  "Plugins/GameCore/Intermediate/Build/Win64/UnrealEditor/Inc/GameCore/UHT/WorldIconMarker.gen.cpp": {
+    "mtime": 1795820853.346111,
+    "seen": 1795820970.469705,
+    "ast_hash": "eda1f531955285b16142058ce799a9b1",
+    "semantic_hash": ""
+  },
+  "Plugins/GameCore/Intermediate/Build/Win64/UnrealEditor/Inc/GameCore/UHT/WorldIconMarker.generated.h": {
+    "mtime": 1795820853.3441114,
+    "seen": 1795820970.4697058,
+    "ast_hash": "88271cf759d917898104df93a677565f",
+    "semantic_hash": ""
+  },
+  "Plugins/GameCore/Intermediate/Build/Win64/x64/UnrealEditor/Development/GameCoreEditor/Definitions.GameCoreEditor.h": {
+    "mtime": 1795820848.8769932,
+    "seen": 1795820970.4697063,
+    "ast_hash": "cd1906297ec0377d4ae06c4b5e10ca23",
+    "semantic_hash": ""
+  },
+  "Plugins/GameCore/Intermediate/Build/Win64/x64/UnrealEditor/Development/GameCoreEditor/GameCoreEditorLibrary.cpp.dep.json": {
+    "mtime": 1795824936.4881635,
+    "seen": 1795825006.0811365,
+    "ast_hash": "8ade4c077c498bba2c7dae1ead85a0a9",
+    "semantic_hash": ""
+  },
+  "Plugins/GameCore/Intermediate/Build/Win64/x64/UnrealEditor/Development/GameCoreEditor/GameCoreEditorModule.cpp.dep.json": {
+    "mtime": 1795824937.3468711,
+    "seen": 1795825006.0811415,
+    "ast_hash": "5be06abca7a8cdecc8d4750012143877",
+    "semantic_hash": ""
+  },
+  "Plugins/GameCore/Intermediate/Build/Win64/x64/UnrealEditor/Development/GameCoreEditor/LiveCodingInfo.json": {
+    "mtime": 1795824901.6649735,
+    "seen": 1795825006.0811434,
+    "ast_hash": "17888bba1a4d07cd4806ae44db506999",
+    "semantic_hash": ""
+  },
+  "Plugins/GameCore/Intermediate/Build/Win64/x64/UnrealEditor/Development/GameCoreEditor/Module.GameCoreEditor.cpp": {
+    "mtime": 1795820848.8879986,
+    "seen": 1795820970.4697094,
+    "ast_hash": "a11258ff56bd861ff3bea4ab105bb0b9",
+    "semantic_hash": ""
+  },
+  "Plugins/GameCore/Intermediate/Build/Win64/x64/UnrealEditor/Development/GameCoreEditor/Module.GameCoreEditor.cpp.dep.json": {
+    "mtime": 1795824938.0057485,
+    "seen": 1795825006.0812309,
+    "ast_hash": "67da001258da80699e661e59df9ed296",
+    "semantic_hash": ""
+  },
+  "Plugins/GameCore/Intermediate/Build/Win64/x64/UnrealEditor/Development/GameCoreEditor/PerModuleInline.gen.cpp": {
+    "mtime": 1795820848.8779964,
+    "seen": 1795820970.4697106,
+    "ast_hash": "5d6e07170664982b5c7edb34f90b753d",
+    "semantic_hash": ""
+  },
+  "Plugins/GameCore/Intermediate/Build/Win64/x64/UnrealEditor/Development/GameCore/AfterimageActor.cpp.dep.json": {
+    "mtime": 1795824903.4244053,
+    "seen": 1795825006.0813167,
+    "ast_hash": "71918550e21f288d77275c7be528917e",
+    "semantic_hash": ""
+  },
+  "Plugins/GameCore/Intermediate/Build/Win64/x64/UnrealEditor/Development/GameCore/AlertBubbleComponent.cpp.dep.json": {
+    "mtime": 1795824903.4364054,
+    "seen": 1795825006.0813177,
+    "ast_hash": "b08c4e5545da18751247277028eff5ad",
+    "semantic_hash": ""
+  },
+  "Plugins/GameCore/Intermediate/Build/Win64/x64/UnrealEditor/Development/GameCore/Definitions.GameCore.h": {
+    "mtime": 1795820848.8764899,
+    "seen": 1795820970.4697127,
+    "ast_hash": "4dcb130f38bfb362981de3f990f3bf3b",
+    "semantic_hash": ""
+  },
+  "Plugins/GameCore/Intermediate/Build/Win64/x64/UnrealEditor/Development/GameCore/GameCoreModule.cpp.dep.json": {
+    "mtime": 1795824903.4214032,
+    "seen": 1795825006.0814013,
+    "ast_hash": "3cb88ef50e9b76d16cb2e2b4277c6fd2",
+    "semantic_hash": ""
+  },
+  "Plugins/GameCore/Intermediate/Build/Win64/x64/UnrealEditor/Development/GameCore/GameCoreSettings.cpp.dep.json": {
+    "mtime": 1795824903.4204035,
+    "seen": 1795825006.0814025,
+    "ast_hash": "820cefc2e1392276ea0b587b34a19385",
+    "semantic_hash": ""
+  },
+  "Plugins/GameCore/Intermediate/Build/Win64/x64/UnrealEditor/Development/GameCore/IconLibrary.cpp.dep.json": {
+    "mtime": 1795824903.4178503,
+    "seen": 1795825006.0814035,
+    "ast_hash": "0626b4b51c41001ebfa886f741df28d8",
+    "semantic_hash": ""
+  },
+  "Plugins/GameCore/Intermediate/Build/Win64/x64/UnrealEditor/Development/GameCore/LiveCodingInfo.json": {
+    "mtime": 1795824901.7104895,
+    "seen": 1795825006.0814044,
+    "ast_hash": "52837d4e877ed629944b2d34f060214d",
+    "semantic_hash": ""
+  },
+  "Plugins/GameCore/Intermediate/Build/Win64/x64/UnrealEditor/Development/GameCore/MeshOverlay.cpp.dep.json": {
+    "mtime": 1795824904.949854,
+    "seen": 1795825006.0814052,
+    "ast_hash": "666a7750bb44b3163840842e2f4811ed",
+    "semantic_hash": ""
+  },
+  "Plugins/GameCore/Intermediate/Build/Win64/x64/UnrealEditor/Development/GameCore/Module.GameCore.cpp": {
+    "mtime": 1795820848.8879986,
+    "seen": 1795820970.4697185,
+    "ast_hash": "f74a0667da9562f25305562748f9e864",
+    "semantic_hash": ""
+  },
+  "Plugins/GameCore/Intermediate/Build/Win64/x64/UnrealEditor/Development/GameCore/Module.GameCore.cpp.dep.json": {
+    "mtime": 1795824906.0176737,
+    "seen": 1795825006.0814826,
+    "ast_hash": "468d26a0d645c97dd2e05dd328b852fa",
+    "semantic_hash": ""
+  },
+  "Plugins/GameCore/Intermediate/Build/Win64/x64/UnrealEditor/Development/GameCore/ParticleBurstActor.cpp.dep.json": {
+    "mtime": 1795824905.1386416,
+    "seen": 1795825006.081486,
+    "ast_hash": "3553953f01e504b587a0e75cebef3ef4",
+    "semantic_hash": ""
+  },
+  "Plugins/GameCore/Intermediate/Build/Win64/x64/UnrealEditor/Development/GameCore/PerModuleInline.gen.cpp": {
+    "mtime": 1795820848.8779964,
+    "seen": 1795820970.4697204,
+    "ast_hash": "5d6e07170664982b5c7edb34f90b753d",
+    "semantic_hash": ""
+  },
+  "Plugins/GameCore/Intermediate/Build/Win64/x64/UnrealEditor/Development/GameCore/RetargetPoseAnimInstance.cpp.dep.json": {
+    "mtime": 1795824905.8609645,
+    "seen": 1795825006.0815651,
+    "ast_hash": "2e35d177b0b02af1d54eedbd83feb242",
+    "semantic_hash": ""
+  },
+  "Plugins/GameCore/Intermediate/Build/Win64/x64/UnrealEditor/Development/GameCore/RetargetedVisualLibrary.cpp.dep.json": {
+    "mtime": 1795824905.9424858,
+    "seen": 1795825006.081566,
+    "ast_hash": "b28beae79a418afde51cd33d89e48f34",
+    "semantic_hash": ""
+  },
+  "Plugins/GameCore/Intermediate/Build/Win64/x64/UnrealEditor/Development/GameCore/RewindComponent.cpp.dep.json": {
+    "mtime": 1795824906.760335,
+    "seen": 1795825006.0815675,
+    "ast_hash": "ec8a758e26410a1a15de6eae5312e52f",
+    "semantic_hash": ""
+  },
+  "Plugins/GameCore/Intermediate/Build/Win64/x64/UnrealEditor/Development/GameCore/RingPulseActor.cpp.dep.json": {
+    "mtime": 1795824906.8039615,
+    "seen": 1795825006.0815687,
+    "ast_hash": "f1de465b86821346be652d977adca9be",
+    "semantic_hash": ""
+  },
+  "Plugins/GameCore/Intermediate/Build/Win64/x64/UnrealEditor/Development/GameCore/ScreenEffectsCameraModifier.cpp.dep.json": {
+    "mtime": 1795824907.587293,
+    "seen": 1795825006.08157,
+    "ast_hash": "35eac13221626218a8c88daf0088667d",
+    "semantic_hash": ""
+  },
+  "Plugins/GameCore/Intermediate/Build/Win64/x64/UnrealEditor/Development/GameCore/ScreenEffectsSubsystem.cpp.dep.json": {
+    "mtime": 1795824907.7228987,
+    "seen": 1795825006.0815709,
+    "ast_hash": "2ddd0408b46418e01d9d4dd2a7188da4",
+    "semantic_hash": ""
+  },
+  "Plugins/GameCore/Intermediate/Build/Win64/x64/UnrealEditor/Development/GameCore/SoundLibrary.cpp.dep.json": {
+    "mtime": 1795824908.1513774,
+    "seen": 1795825006.0815716,
+    "ast_hash": "cfdc545835e9a1e2547f736a94de6b63",
+    "semantic_hash": ""
+  },
+  "Plugins/GameCore/Intermediate/Build/Win64/x64/UnrealEditor/Development/GameCore/SwingingPropActor.cpp.dep.json": {
+    "mtime": 1795824908.2478364,
+    "seen": 1795825006.0815725,
+    "ast_hash": "5029a07b3224b73e7529dc1f1eb4b121",
+    "semantic_hash": ""
+  },
+  "Plugins/GameCore/Intermediate/Build/Win64/x64/UnrealEditor/Development/GameCore/TimeLockSubsystem.cpp.dep.json": {
+    "mtime": 1795824908.4320462,
+    "seen": 1795825006.0815735,
+    "ast_hash": "248d3997e960758130639fea7eabd9e3",
+    "semantic_hash": ""
+  },
+  "Plugins/GameCore/Intermediate/Build/Win64/x64/UnrealEditor/Development/GameCore/VisionConeComponent.cpp.dep.json": {
+    "mtime": 1795824909.0700567,
+    "seen": 1795825006.0815742,
+    "ast_hash": "c46d1cd192a53f4e1b7c663d2222f279",
+    "semantic_hash": ""
+  },
+  "Plugins/GameCore/Intermediate/Build/Win64/x64/UnrealEditor/Development/GameCore/WorldIconMarker.cpp.dep.json": {
+    "mtime": 1795824909.309805,
+    "seen": 1795825006.081575,
+    "ast_hash": "d4b63267b0885422ce9fed7533ce22af",
+    "semantic_hash": ""
+  },
+  "Plugins/GameCore/Source/GameCoreEditor/GameCoreEditor.Build.cs": {
+    "mtime": 1795820708.6056821,
+    "seen": 1795820970.469728,
+    "ast_hash": "f4b20374533e54998be3e246ed4dcaf9",
+    "semantic_hash": ""
+  },
+  "Plugins/GameCore/Source/GameCoreEditor/Private/GameCoreEditorLibrary.cpp": {
+    "mtime": 1795820708.7947211,
+    "seen": 1795820970.4697287,
+    "ast_hash": "f263e2414cc11f304fff714df4187b93",
+    "semantic_hash": ""
+  },
+  "Plugins/GameCore/Source/GameCoreEditor/Private/GameCoreEditorModule.cpp": {
+    "mtime": 1795820708.8802948,
+    "seen": 1795820970.4697292,
+    "ast_hash": "7a7abd967f449168b84c565a7150b613",
+    "semantic_hash": ""
+  },
+  "Plugins/GameCore/Source/GameCoreEditor/Public/GameCoreEditorLibrary.h": {
+    "mtime": 1795820708.7017486,
+    "seen": 1795820970.4697301,
+    "ast_hash": "8de41d667f6bd710dfb02ac0bc68577e",
+    "semantic_hash": ""
+  },
+  "Plugins/GameCore/Source/GameCore/GameCore.Build.cs": {
+    "mtime": 1795820345.6397264,
+    "seen": 1795820970.4697309,
+    "ast_hash": "87166c3a86dba1ec010f2de4f00fe87e",
+    "semantic_hash": ""
+  },
+  "Plugins/GameCore/Source/GameCore/Private/Animation/RetargetPoseAnimInstance.cpp": {
+    "mtime": 1795820607.445784,
+    "seen": 1795820970.4697313,
+    "ast_hash": "8560df42ed27a32f15ad7dede91085e7",
+    "semantic_hash": ""
+  },
+  "Plugins/GameCore/Source/GameCore/Private/Animation/RetargetedVisualLibrary.cpp": {
+    "mtime": 1795820607.652881,
+    "seen": 1795820970.4697318,
+    "ast_hash": "1709acfe981201a4986aef12c2a4a482",
+    "semantic_hash": ""
+  },
+  "Plugins/GameCore/Source/GameCore/Private/Assets/IconLibrary.cpp": {
+    "mtime": 1795820532.57116,
+    "seen": 1795820970.4697325,
+    "ast_hash": "658a95eada9b9744c2cc324c5b6b914f",
+    "semantic_hash": ""
+  },
+  "Plugins/GameCore/Source/GameCore/Private/Assets/SoundLibrary.cpp": {
+    "mtime": 1795824882.2529979,
+    "seen": 1795825006.082177,
+    "ast_hash": "870507f0b18d5ad6dba333dc22c35c30",
+    "semantic_hash": ""
+  },
+  "Plugins/GameCore/Source/GameCore/Private/FX/AfterimageActor.cpp": {
+    "mtime": 1795820468.260756,
+    "seen": 1795820970.469734,
+    "ast_hash": "a044302b7c09222067732db5b834fc79",
+    "semantic_hash": ""
+  },
+  "Plugins/GameCore/Source/GameCore/Private/FX/AlertBubbleComponent.cpp": {
+    "mtime": 1795820572.4347348,
+    "seen": 1795820970.469735,
+    "ast_hash": "33b6b9ff969ad9836e23df8e66524bb8",
+    "semantic_hash": ""
+  },
+  "Plugins/GameCore/Source/GameCore/Private/FX/MeshOverlay.cpp": {
+    "mtime": 1795820468.4626656,
+    "seen": 1795820970.4697354,
+    "ast_hash": "446eda249304087699bbba20754ea1d0",
+    "semantic_hash": ""
+  },
+  "Plugins/GameCore/Source/GameCore/Private/FX/ParticleBurstActor.cpp": {
+    "mtime": 1795820414.2898808,
+    "seen": 1795820970.469736,
+    "ast_hash": "05f739169251fcc64b8c4651148b71d4",
+    "semantic_hash": ""
+  },
+  "Plugins/GameCore/Source/GameCore/Private/FX/RingPulseActor.cpp": {
+    "mtime": 1795820443.215655,
+    "seen": 1795820970.4697368,
+    "ast_hash": "088e42d1dee004b919014b1f02aac179",
+    "semantic_hash": ""
+  },
+  "Plugins/GameCore/Source/GameCore/Private/FX/ScreenEffectsCameraModifier.cpp": {
+    "mtime": 1795820506.9296713,
+    "seen": 1795820970.4697375,
+    "ast_hash": "f0ac8c01bee59410d534bbfaf69bcb4b",
+    "semantic_hash": ""
+  },
+  "Plugins/GameCore/Source/GameCore/Private/FX/ScreenEffectsSubsystem.cpp": {
+    "mtime": 1795820506.7306123,
+    "seen": 1795820970.469738,
+    "ast_hash": "562e4a6fdf7cd5d1ac50853b78f67d94",
+    "semantic_hash": ""
+  },
+  "Plugins/GameCore/Source/GameCore/Private/FX/VisionConeComponent.cpp": {
+    "mtime": 1795820572.6401205,
+    "seen": 1795820970.4697387,
+    "ast_hash": "9b0e59b3a509fda21769a9ffafae2162",
+    "semantic_hash": ""
+  },
+  "Plugins/GameCore/Source/GameCore/Private/FX/WorldIconMarker.cpp": {
+    "mtime": 1795820572.8311653,
+    "seen": 1795820970.4697394,
+    "ast_hash": "a7a0275658c15d0054e76a7ce2a1aa94",
+    "semantic_hash": ""
+  },
+  "Plugins/GameCore/Source/GameCore/Private/GameCoreModule.cpp": {
+    "mtime": 1795820318.6353922,
+    "seen": 1795820970.46974,
+    "ast_hash": "ef3f621779fc8ead5286a0762c7f45a9",
+    "semantic_hash": ""
+  },
+  "Plugins/GameCore/Source/GameCore/Private/GameCoreSettings.cpp": {
+    "mtime": 1795820345.73486,
+    "seen": 1795820970.4697406,
+    "ast_hash": "155fb526073ab1fc74e954c11aaa2200",
+    "semantic_hash": ""
+  },
+  "Plugins/GameCore/Source/GameCore/Private/Props/SwingingPropActor.cpp": {
+    "mtime": 1795820708.5076714,
+    "seen": 1795820970.4697413,
+    "ast_hash": "6dab0fa25fef8ee54cfafd21abd77e89",
+    "semantic_hash": ""
+  },
+  "Plugins/GameCore/Source/GameCore/Private/Time/RewindComponent.cpp": {
+    "mtime": 1795820677.5866704,
+    "seen": 1795820970.4697418,
+    "ast_hash": "e385aeeef7ec394e5616d92ae881c4d8",
+    "semantic_hash": ""
+  },
+  "Plugins/GameCore/Source/GameCore/Private/Time/TimeLockSubsystem.cpp": {
+    "mtime": 1795820677.3837268,
+    "seen": 1795820970.4697425,
+    "ast_hash": "5f92a5f0169053379cd2f726751f98bc",
+    "semantic_hash": ""
+  },
+  "Plugins/GameCore/Source/GameCore/Public/Animation/RetargetPoseAnimInstance.h": {
+    "mtime": 1795820607.3372355,
+    "seen": 1795820970.469743,
+    "ast_hash": "54fdb9740f046cf98cd46cd4d69280c1",
+    "semantic_hash": ""
+  },
+  "Plugins/GameCore/Source/GameCore/Public/Animation/RetargetedVisualLibrary.h": {
+    "mtime": 1795820607.5498474,
+    "seen": 1795820970.4697437,
+    "ast_hash": "ec090f41f029364eb1dbcc2e6660ffe0",
+    "semantic_hash": ""
+  },
+  "Plugins/GameCore/Source/GameCore/Public/Assets/IconLibrary.h": {
+    "mtime": 1795820532.464751,
+    "seen": 1795820970.4697444,
+    "ast_hash": "da3698783101bc2cd57472bb2e9adc41",
+    "semantic_hash": ""
+  },
+  "Plugins/GameCore/Source/GameCore/Public/Assets/SoundLibrary.h": {
+    "mtime": 1795820532.6777265,
+    "seen": 1795820970.469745,
+    "ast_hash": "d2cc73b261c69221c6166e7a47bf2afc",
+    "semantic_hash": ""
+  },
+  "Plugins/GameCore/Source/GameCore/Public/FX/AfterimageActor.h": {
+    "mtime": 1795820468.1541915,
+    "seen": 1795820970.4697456,
+    "ast_hash": "6c6d48e06852dc4af3bac7d9e17a8f22",
+    "semantic_hash": ""
+  },
+  "Plugins/GameCore/Source/GameCore/Public/FX/AlertBubbleComponent.h": {
+    "mtime": 1795820572.3263786,
+    "seen": 1795820970.469746,
+    "ast_hash": "004bb897da32c4251fc7ce788fdb2f19",
+    "semantic_hash": ""
+  },
+  "Plugins/GameCore/Source/GameCore/Public/FX/MeshOverlay.h": {
+    "mtime": 1795820468.3643653,
+    "seen": 1795820970.4697466,
+    "ast_hash": "0a1ee4b411f1f7e2f82b325de3c42c3b",
+    "semantic_hash": ""
+  },
+  "Plugins/GameCore/Source/GameCore/Public/FX/ParticleBurstActor.h": {
+    "mtime": 1795820379.9279337,
+    "seen": 1795820970.4697475,
+    "ast_hash": "72dd499dd1f95198125c0a6657edb358",
+    "semantic_hash": ""
+  },
+  "Plugins/GameCore/Source/GameCore/Public/FX/RingPulseActor.h": {
+    "mtime": 1795820443.110884,
+    "seen": 1795820970.469748,
+    "ast_hash": "fd2ceca7c651c2fd0101d65be9940c79",
+    "semantic_hash": ""
+  },
+  "Plugins/GameCore/Source/GameCore/Public/FX/ScreenEffectsCameraModifier.h": {
+    "mtime": 1795820506.821185,
+    "seen": 1795820970.4697485,
+    "ast_hash": "d5d4690cf2abbba839c484c08dc2e9e7",
+    "semantic_hash": ""
+  },
+  "Plugins/GameCore/Source/GameCore/Public/FX/ScreenEffectsSubsystem.h": {
+    "mtime": 1795820506.616798,
+    "seen": 1795820970.4697492,
+    "ast_hash": "19dd473afcb51950640e185d258f2987",
+    "semantic_hash": ""
+  },
+  "Plugins/GameCore/Source/GameCore/Public/FX/VisionConeComponent.h": {
+    "mtime": 1795820572.5411043,
+    "seen": 1795820970.46975,
+    "ast_hash": "beecd1e901495d56eda9e9d4b2ce4388",
+    "semantic_hash": ""
+  },
+  "Plugins/GameCore/Source/GameCore/Public/FX/WorldIconMarker.h": {
+    "mtime": 1795820572.7368512,
+    "seen": 1795820970.4697506,
+    "ast_hash": "290d790edcc872b06ec4862292489211",
+    "semantic_hash": ""
+  },
+  "Plugins/GameCore/Source/GameCore/Public/GameCoreLog.h": {
+    "mtime": 1795820318.5148995,
+    "seen": 1795820970.4697514,
+    "ast_hash": "db97a0688967e711c84046873a908629",
+    "semantic_hash": ""
+  },
+  "Plugins/GameCore/Source/GameCore/Public/GameCoreSettings.h": {
+    "mtime": 1795820345.6914468,
+    "seen": 1795820970.469752,
+    "ast_hash": "15cb215d6814f6b3cc90b854f4877cf1",
+    "semantic_hash": ""
+  },
+  "Plugins/GameCore/Source/GameCore/Public/Props/SwingingPropActor.h": {
+    "mtime": 1795820708.389747,
+    "seen": 1795820970.4697526,
+    "ast_hash": "49392c0cb9c3d01b4ef15c85565a2a96",
+    "semantic_hash": ""
+  },
+  "Plugins/GameCore/Source/GameCore/Public/Time/RewindComponent.h": {
+    "mtime": 1795820677.4857583,
+    "seen": 1795820970.4697533,
+    "ast_hash": "0a8ac5c4e585f38cfd834bb57416e388",
+    "semantic_hash": ""
+  },
+  "Plugins/GameCore/Source/GameCore/Public/Time/TimeLockSubsystem.h": {
+    "mtime": 1795820639.59477,
+    "seen": 1795820970.4697542,
+    "ast_hash": "e0340fa7f7cbb036d3cc77d1f7bde347",
+    "semantic_hash": ""
+  },
+  "Plugins/GameCore/Source/GameCore/Public/Time/TimeLockable.h": {
+    "mtime": 1795820639.4922187,
+    "seen": 1795820970.4697547,
+    "ast_hash": "fd1a78477447d698fd3e34319180bb11",
+    "semantic_hash": ""
+  },
+  "Saved/Backups/2026-11-27_pre-refactor/Source/ShelfLife.Target.cs": {
+    "mtime": 1795820069.4361799,
+    "seen": 1795820970.4697564,
+    "ast_hash": "e6efb0bd5c0b722ac1059b23ebd731d2",
+    "semantic_hash": ""
+  },
+  "Saved/Backups/2026-11-27_pre-refactor/Source/ShelfLifeEditor.Target.cs": {
+    "mtime": 1795820069.4361799,
+    "seen": 1795820970.469757,
+    "ast_hash": "7d8c578606264520ff6a5f01af62d4be",
+    "semantic_hash": ""
+  },
+  "Saved/Backups/2026-11-27_pre-refactor/Source/ShelfLife/ShelfLife.Build.cs": {
+    "mtime": 1795820069.4371789,
+    "seen": 1795820970.4697578,
+    "ast_hash": "938a14b9bf21a89bf5c38bc7d27e352c",
+    "semantic_hash": ""
+  },
+  "Saved/Backups/2026-11-27_pre-refactor/Source/ShelfLife/ShelfLife.cpp": {
+    "mtime": 1795820069.4381788,
+    "seen": 1795820970.4697583,
+    "ast_hash": "5d7b51de9985b5cb2a2270a64a0cca32",
+    "semantic_hash": ""
+  },
+  "Saved/Backups/2026-11-27_pre-refactor/Source/ShelfLife/ShelfLife.h": {
+    "mtime": 1795820069.4371789,
+    "seen": 1795820970.469759,
+    "ast_hash": "8e9450eec37cdf165c65ca0572c8821c",
+    "semantic_hash": ""
+  },
+  "Saved/Backups/2026-11-27_pre-refactor/Source/ShelfLife/ShelfLifeBeats.cpp": {
+    "mtime": 1795820069.4441805,
+    "seen": 1795820970.4697595,
+    "ast_hash": "1bbb6116de7e0cd9c72f68b6330db237",
+    "semantic_hash": ""
+  },
+  "Saved/Backups/2026-11-27_pre-refactor/Source/ShelfLife/ShelfLifeCoop.cpp": {
+    "mtime": 1795820069.4401765,
+    "seen": 1795820970.4697602,
+    "ast_hash": "d95010adf3627ddd196a8e2eda0d55cf",
+    "semantic_hash": ""
+  },
+  "Saved/Backups/2026-11-27_pre-refactor/Source/ShelfLife/ShelfLifeCoop.h": {
+    "mtime": 1795820069.4381788,
+    "seen": 1795820970.4697611,
+    "ast_hash": "3dfe4cc25c72d0b2908ccd66655c437c",
+    "semantic_hash": ""
+  },
+  "Saved/Backups/2026-11-27_pre-refactor/Source/ShelfLife/ShelfLifeDemo.cpp": {
+    "mtime": 1795820069.439177,
+    "seen": 1795820970.4697616,
+    "ast_hash": "56e26bda5aa924cd6dcdfb127c0c6568",
+    "semantic_hash": ""
+  },
+  "Saved/Backups/2026-11-27_pre-refactor/Source/ShelfLife/ShelfLifeEditorLibrary.cpp": {
+    "mtime": 1795820069.4411812,
+    "seen": 1795820970.469762,
+    "ast_hash": "b9d474f0b5b52631dee67890007b43c7",
+    "semantic_hash": ""
+  },
+  "Saved/Backups/2026-11-27_pre-refactor/Source/ShelfLife/ShelfLifeEditorLibrary.h": {
+    "mtime": 1795820069.4411812,
+    "seen": 1795820970.4697628,
+    "ast_hash": "34d6fc5d3686a3c39912aa16d834d291",
+    "semantic_hash": ""
+  },
+  "Saved/Backups/2026-11-27_pre-refactor/Source/ShelfLife/ShelfLifeFX.cpp": {
+    "mtime": 1795820069.4431813,
+    "seen": 1795820970.4697633,
+    "ast_hash": "be5bdc8071c184a6b8ef192e7d614d13",
+    "semantic_hash": ""
+  },
+  "Saved/Backups/2026-11-27_pre-refactor/Source/ShelfLife/ShelfLifeFX.h": {
+    "mtime": 1795820069.4451811,
+    "seen": 1795820970.4697638,
+    "ast_hash": "a7811e8e1c9d63786a950864b732992b",
+    "semantic_hash": ""
+  },
+  "Saved/Backups/2026-11-27_pre-refactor/Source/ShelfLife/ShelfLifeGameplay.cpp": {
+    "mtime": 1795820069.4421804,
+    "seen": 1795820970.4697647,
+    "ast_hash": "d9b7c6258a22df7caed2b26d1a935b20",
+    "semantic_hash": ""
+  },
+  "Saved/Backups/2026-11-27_pre-refactor/Source/ShelfLife/ShelfLifeGameplay.h": {
+    "mtime": 1795820069.4461823,
+    "seen": 1795820970.4697652,
+    "ast_hash": "43e1212445a98493efd6aa41c8090956",
+    "semantic_hash": ""
+  },
+  "Saved/Backups/2026-11-27_pre-refactor/Source/ShelfLife/ShelfLifeSwingingProp.cpp": {
+    "mtime": 1795820069.4401765,
+    "seen": 1795820970.469766,
+    "ast_hash": "1b92c77c6120a4bd48d1b12a3fea88f3",
+    "semantic_hash": ""
+  },
+  "Saved/Backups/2026-11-27_pre-refactor/Source/ShelfLife/ShelfLifeSwingingProp.h": {
+    "mtime": 1795820069.439177,
+    "seen": 1795820970.4697664,
+    "ast_hash": "96c30dc724b76f1c51b52f88790b040c",
+    "semantic_hash": ""
+  },
+  "Saved/Backups/2026-11-27_pre-refactor/Source/ShelfLife/ShelfLifeToys.cpp": {
+    "mtime": 1795820069.4431813,
+    "seen": 1795820970.4697669,
+    "ast_hash": "1b2b410ba7dcb585a58d9f76ac86c839",
+    "semantic_hash": ""
+  },
+  "Saved/Backups/2026-11-27_pre-refactor/Source/ShelfLife/ShelfLifeToys.h": {
+    "mtime": 1795820069.4441805,
+    "seen": 1795820970.4697676,
+    "ast_hash": "2f6b025c15b329d5431bd568d6da6a96",
+    "semantic_hash": ""
+  },
+  "Saved/Backups/smoke_baseline/00_intro.png": {
+    "mtime": 1795824752.1844752,
+    "seen": 1795825006.0869899,
+    "ast_hash": "608bd584f22c02dfea5fd96e25e966ee",
+    "semantic_hash": ""
+  },
+  "Saved/Backups/smoke_baseline/00a_puck.png": {
+    "mtime": 1795824752.189475,
+    "seen": 1795825006.086991,
+    "ast_hash": "49772958c17e49de32772d0d0da79f24",
+    "semantic_hash": ""
+  },
+  "Saved/Backups/smoke_baseline/01_player_view.png": {
+    "mtime": 1795824752.1952755,
+    "seen": 1795825006.086992,
+    "ast_hash": "7504f77b0115d3e0856eaa4d034ef0a6",
+    "semantic_hash": ""
+  },
+  "Saved/Backups/smoke_baseline/01b_dialogue_hud.png": {
+    "mtime": 1795824752.1997874,
+    "seen": 1795825006.086993,
+    "ast_hash": "2846ae260f3a457865383ecd1cb70b4c",
+    "semantic_hash": ""
+  },
+  "Saved/Backups/smoke_baseline/02_overview.png": {
+    "mtime": 1795824752.2047873,
+    "seen": 1795825006.0869937,
+    "ast_hash": "3982e883e6266958ded527f3b6c4422d",
+    "semantic_hash": ""
+  },
+  "Saved/Backups/smoke_baseline/03_toys.png": {
+    "mtime": 1795824752.2087872,
+    "seen": 1795825006.0869944,
+    "ast_hash": "f7353e1a99037d88baa1147e0601efee",
+    "semantic_hash": ""
+  },
+  "Saved/Backups/smoke_baseline/04_carry.png": {
+    "mtime": 1795824752.211786,
+    "seen": 1795825006.0869951,
+    "ast_hash": "6d59db11126efa6d8fd4c932c633cd45",
+    "semantic_hash": ""
+  },
+  "Saved/Backups/smoke_baseline/05_timelock.png": {
+    "mtime": 1795824752.2162952,
+    "seen": 1795825006.086996,
+    "ast_hash": "93027904a07a9ac96eb64327102898fb",
+    "semantic_hash": ""
+  },
+  "Saved/Backups/smoke_baseline/06_rewind.png": {
+    "mtime": 1795824752.2202952,
+    "seen": 1795825006.086997,
+    "ast_hash": "1f0bcbba9163a55a93080e219b96f2af",
+    "semantic_hash": ""
+  },
+  "Saved/Backups/smoke_baseline/07_stomp.png": {
+    "mtime": 1795824752.2242951,
+    "seen": 1795825006.0869977,
+    "ast_hash": "2921bb33aa40c9d8e91964996ca6ce3b",
+    "semantic_hash": ""
+  },
+  "Saved/Backups/smoke_baseline/08_decoy.png": {
+    "mtime": 1795824752.2292948,
+    "seen": 1795825006.0869985,
+    "ast_hash": "716c48d29ca043cd8f50d16eaeaef8ef",
+    "semantic_hash": ""
+  },
+  "Saved/Backups/smoke_baseline/09_dodge.png": {
+    "mtime": 1795824752.233299,
+    "seen": 1795825006.0869992,
+    "ast_hash": "f5845a4c08051d996ddf4674d68c9822",
+    "semantic_hash": ""
+  },
+  "Saved/Backups/smoke_baseline/10_puzzle.png": {
+    "mtime": 1795824752.2372985,
+    "seen": 1795825006.087,
+    "ast_hash": "c80dec98c2ed146e9e8dbe8577412b8e",
+    "semantic_hash": ""
+  },
+  "Saved/Backups/smoke_baseline/11_escape.png": {
+    "mtime": 1795824752.2412987,
+    "seen": 1795825006.0870006,
+    "ast_hash": "5048f8f805c52f3a02d393b839c26883",
+    "semantic_hash": ""
+  },
+  "Saved/Backups/smoke_baseline/12_gravity.png": {
+    "mtime": 1795824752.2448027,
+    "seen": 1795825006.0870013,
+    "ast_hash": "192e3274893a9aa3e0a9e9164804c9e3",
+    "semantic_hash": ""
+  },
+  "Saved/Backups/smoke_baseline/12b_puck.png": {
+    "mtime": 1795824752.249336,
+    "seen": 1795825006.087002,
+    "ast_hash": "39cc0ebba6c896af15424c791fde3ae2",
+    "semantic_hash": ""
+  },
+  "Saved/Backups/smoke_baseline/13_lane1.png": {
+    "mtime": 1795824752.2533362,
+    "seen": 1795825006.0870032,
+    "ast_hash": "1bed421a53af0d5d0ff312256c8dfb13",
+    "semantic_hash": ""
+  },
+  "Saved/Backups/smoke_baseline/13_lane2.png": {
+    "mtime": 1795824752.2573357,
+    "seen": 1795825006.0870042,
+    "ast_hash": "cd961dc176a38a489ab3c61cee6e497f",
+    "semantic_hash": ""
+  },
+  "Saved/Backups/smoke_baseline/13_lane3.png": {
+    "mtime": 1795824752.261336,
+    "seen": 1795825006.087005,
+    "ast_hash": "6b8293809c6ca2aa91b254d318183eec",
+    "semantic_hash": ""
+  },
+  "Saved/Backups/smoke_baseline/15_split.png": {
+    "mtime": 1795824752.265339,
+    "seen": 1795825006.0870056,
+    "ast_hash": "0652c5db3456cf6bf104c77ac6a16661",
+    "semantic_hash": ""
+  },
+  "Saved/Backups/smoke_baseline/16_split_nofx.png": {
+    "mtime": 1795824752.2693388,
+    "seen": 1795825006.0870066,
+    "ast_hash": "3618e37d49248c89c080cdda3c65b96c",
+    "semantic_hash": ""
+  },
+  "Saved/Backups/smoke_baseline/17_split_nopp.png": {
+    "mtime": 1795824752.2733388,
+    "seen": 1795825006.0870073,
+    "ast_hash": "cac6727c2e93c2552b4034d15acd424f",
+    "semantic_hash": ""
+  },
+  "Saved/Demo/review/r_0300.jpg": {
+    "mtime": 1795668742.820191,
+    "seen": 1795820970.470418,
+    "ast_hash": "14c0fc21b918b350d53ba6b6e6901d69",
+    "semantic_hash": ""
+  },
+  "Saved/Demo/review/r_0700.jpg": {
+    "mtime": 1795668742.8787615,
+    "seen": 1795820970.4704187,
+    "ast_hash": "30e22cf3a199d20393516a7aab365100",
+    "semantic_hash": ""
+  },
+  "Saved/Demo/review/r_0850.jpg": {
+    "mtime": 1795668889.2917776,
+    "seen": 1795820970.4704192,
+    "ast_hash": "0f1ac358940d40f1fec3d1d90c75450b",
+    "semantic_hash": ""
+  },
+  "Saved/Demo/review/r_0950.jpg": {
+    "mtime": 1795668889.3533175,
+    "seen": 1795820970.47042,
+    "ast_hash": "f0684e351b27b4bc641fe80a51391032",
+    "semantic_hash": ""
+  },
+  "Saved/Demo/review/r_1000.jpg": {
+    "mtime": 1795668889.414332,
+    "seen": 1795820970.4704206,
+    "ast_hash": "74df25bf72639a7fff3afa3e9ecde89a",
+    "semantic_hash": ""
+  },
+  "Saved/Demo/review/r_1050.jpg": {
+    "mtime": 1795668889.4749339,
+    "seen": 1795820970.4704213,
+    "ast_hash": "647a49ff3459a30d3d86a92311e45121",
+    "semantic_hash": ""
+  },
+  "Saved/Demo/review/r_1100.jpg": {
+    "mtime": 1795668742.9362984,
+    "seen": 1795820970.470422,
+    "ast_hash": "da5ef3e3d3844f9bad34a08693def513",
+    "semantic_hash": ""
+  },
+  "Saved/Demo/review/r_1500.jpg": {
+    "mtime": 1795668742.9838133,
+    "seen": 1795820970.4704225,
+    "ast_hash": "efb024bbaf6491a29ff5d33d1baa7c62",
+    "semantic_hash": ""
+  },
+  "Saved/Demo/review/r_1900.jpg": {
+    "mtime": 1795668743.035107,
+    "seen": 1795820970.470423,
+    "ast_hash": "5ecb2885debc4aa5230b4c9ed8196938",
+    "semantic_hash": ""
+  },
+  "Saved/Demo/review/r_2300.jpg": {
+    "mtime": 1795668743.1033382,
+    "seen": 1795820970.4704237,
+    "ast_hash": "f0924b8f2029a3c1f46e162cb4672782",
+    "semantic_hash": ""
+  },
+  "Saved/Demo/review/r_2700.jpg": {
+    "mtime": 1795668743.15386,
+    "seen": 1795820970.4704244,
+    "ast_hash": "6cb7821debdda0b518a40f14efb09d66",
+    "semantic_hash": ""
+  },
+  "Saved/Demo/review/r_3100.jpg": {
+    "mtime": 1795668743.2045846,
+    "seen": 1795820970.4704251,
+    "ast_hash": "8c0048100dac2e47c84f97a21686a0b4",
+    "semantic_hash": ""
+  },
+  "Saved/Demo/review/r_3500.jpg": {
+    "mtime": 1795668743.2547157,
+    "seen": 1795820970.4704256,
+    "ast_hash": "81c794417f4cd8d9b91b012d19c7e28b",
+    "semantic_hash": ""
+  },
+  "Saved/Demo/review/v2_0950.jpg": {
+    "mtime": 1795670194.0790238,
+    "seen": 1795820970.4704263,
+    "ast_hash": "98aa917eaba45e538c15ebc992f8d293",
+    "semantic_hash": ""
+  },
+  "Saved/Demo/review/v2_1500.jpg": {
+    "mtime": 1795670194.141352,
+    "seen": 1795820970.4704268,
+    "ast_hash": "f750fb1477f9beba3f01130deb436bbf",
+    "semantic_hash": ""
+  },
+  "Saved/Demo/review/v2_2100.jpg": {
+    "mtime": 1795670194.1981716,
+    "seen": 1795820970.4704278,
+    "ast_hash": "6c6534606d3e988a60a411410d76c7e4",
+    "semantic_hash": ""
+  },
+  "Saved/Demo/review/v2_2850.jpg": {
+    "mtime": 1795670194.2517583,
+    "seen": 1795820970.4704285,
+    "ast_hash": "17511839d2f1a484f648cca1afac93d2",
+    "semantic_hash": ""
+  },
+  "Saved/Demo/review/v2_3150.jpg": {
+    "mtime": 1795670194.3077106,
+    "seen": 1795820970.470429,
+    "ast_hash": "01e5baba249ffda5e875880deb402c5d",
+    "semantic_hash": ""
+  },
+  "Saved/Demo/review/v2_3450.jpg": {
+    "mtime": 1795670194.363017,
+    "seen": 1795820970.4704297,
+    "ast_hash": "2cf35192830ea21c4d3a4dddd77484a3",
+    "semantic_hash": ""
+  },
+  "Saved/Demo/review/v2_4300.jpg": {
+    "mtime": 1795670194.4176335,
+    "seen": 1795820970.4704301,
+    "ast_hash": "9863f64161606f965bada236b08409fd",
+    "semantic_hash": ""
+  },
+  "Saved/Smoke/00a_puck.png": {
+    "mtime": 1795831233.1244826,
+    "seen": 1795831441.563421,
+    "ast_hash": "78ab81d778b26036609073054dabddb9",
+    "semantic_hash": ""
+  },
+  "Saved/Smoke/13_lane1.png": {
+    "mtime": 1795831248.1826031,
+    "seen": 1795831441.563438,
+    "ast_hash": "b3b5dbc5d1a1fd4ddc026e9fa685f59e",
+    "semantic_hash": ""
+  },
+  "Saved/Smoke/13_lane2.png": {
+    "mtime": 1795831248.5874171,
+    "seen": 1795831441.5634391,
+    "ast_hash": "db3c827d62ef757c62b19e6ed1a4be7b",
+    "semantic_hash": ""
+  },
+  "Saved/Smoke/13_lane3.png": {
+    "mtime": 1795831248.9829757,
+    "seen": 1795831441.5634403,
+    "ast_hash": "8e553469360a51afa1b4b301de855d84",
+    "semantic_hash": ""
+  },
+  "Saved/Demo/ShelfLife_Demo.mp4": {
+    "mtime": 1795725732.7283897,
+    "seen": 1795820970.4707994,
+    "ast_hash": "71893a12ac54ba21c6662a20109ecbfb",
+    "semantic_hash": ""
+  },
+  "Intermediate/Build/Win64/UnrealEditor/Inc/ShelfLifeDev/UHT/ShelfLifeDemoAutopilotComponent.gen.cpp": {
+    "mtime": 1795822454.749478,
+    "seen": 1795825006.0739682,
+    "ast_hash": "a92c46c137cd6eea821a47f7485805e1",
+    "semantic_hash": ""
+  },
+  "Intermediate/Build/Win64/UnrealEditor/Inc/ShelfLifeDev/UHT/ShelfLifeDemoAutopilotComponent.generated.h": {
+    "mtime": 1795822454.748478,
+    "seen": 1795825006.0739694,
+    "ast_hash": "9acdd8169fe7e88acacdaa404cdec25a",
+    "semantic_hash": ""
+  },
+  "Intermediate/Build/Win64/UnrealEditor/Inc/ShelfLifeDev/UHT/ShelfLifeDev.init.gen.cpp": {
+    "mtime": 1795822454.7665687,
+    "seen": 1795825006.0739703,
+    "ast_hash": "d69c598e2d9144455a9824ae4e9066dc",
+    "semantic_hash": ""
+  },
+  "Intermediate/Build/Win64/UnrealEditor/Inc/ShelfLifeDev/UHT/ShelfLifeDevClasses.h": {
+    "mtime": 1795822454.765568,
+    "seen": 1795825006.0739715,
+    "ast_hash": "cd5661638c4a558f0ca149b4c140a761",
+    "semantic_hash": ""
+  },
+  "Intermediate/Build/Win64/UnrealEditor/Inc/ShelfLifeDev/UHT/ShelfLifeSmokeTestComponent.gen.cpp": {
+    "mtime": 1795822454.7589903,
+    "seen": 1795825006.0739727,
+    "ast_hash": "5ecfd9e0ff4c160aa6c1cf056dedf223",
+    "semantic_hash": ""
+  },
+  "Intermediate/Build/Win64/UnrealEditor/Inc/ShelfLifeDev/UHT/ShelfLifeSmokeTestComponent.generated.h": {
+    "mtime": 1795822454.7589903,
+    "seen": 1795825006.0739744,
+    "ast_hash": "dcf5a4000fb1963d0e44e8761982326f",
+    "semantic_hash": ""
+  },
+  "Intermediate/Build/Win64/UnrealEditor/Inc/ShelfLifeDev/UHT/ShelfLifeSplitTestComponent.gen.cpp": {
+    "mtime": 1795822454.7599905,
+    "seen": 1795825006.0739753,
+    "ast_hash": "67f997b12c6b7fe333f9c122a46ebc6c",
+    "semantic_hash": ""
+  },
+  "Intermediate/Build/Win64/UnrealEditor/Inc/ShelfLifeDev/UHT/ShelfLifeSplitTestComponent.generated.h": {
+    "mtime": 1795822454.7599905,
+    "seen": 1795825006.073976,
+    "ast_hash": "3fe53e4f5de35a08b6101c872a0b6bdc",
+    "semantic_hash": ""
+  },
+  "Intermediate/Build/Win64/UnrealEditor/Inc/ShelfLife/UHT/ShelfLifeCameraRigComponent.gen.cpp": {
+    "mtime": 1795822181.6084526,
+    "seen": 1795825006.0739787,
+    "ast_hash": "f3327278fcbde196555e371354192cb8",
+    "semantic_hash": ""
+  },
+  "Intermediate/Build/Win64/UnrealEditor/Inc/ShelfLife/UHT/ShelfLifeCameraRigComponent.generated.h": {
+    "mtime": 1795822181.6074479,
+    "seen": 1795825006.0739799,
+    "ast_hash": "3f12adf8a184304b94883d2ae965e893",
+    "semantic_hash": ""
+  },
+  "Intermediate/Build/Win64/UnrealEditor/Inc/ShelfLife/UHT/ShelfLifeCoopDirector.gen.cpp": {
+    "mtime": 1795822937.4759057,
+    "seen": 1795825006.074079,
+    "ast_hash": "eea0595f823f5064a743a40c123f12c4",
+    "semantic_hash": ""
+  },
+  "Intermediate/Build/Win64/UnrealEditor/Inc/ShelfLife/UHT/ShelfLifeCoopDirector.generated.h": {
+    "mtime": 1795822937.4428432,
+    "seen": 1795825006.07408,
+    "ast_hash": "ea48ce0f1c4d681c06ee80b1fa593d42",
+    "semantic_hash": ""
+  },
+  "Intermediate/Build/Win64/UnrealEditor/Inc/ShelfLife/UHT/ShelfLifeCrank.gen.cpp": {
+    "mtime": 1795821495.9398246,
+    "seen": 1795825006.074081,
+    "ast_hash": "35a880f70d0879a4eeb68c5bb1ac68e1",
+    "semantic_hash": ""
+  },
+  "Intermediate/Build/Win64/UnrealEditor/Inc/ShelfLife/UHT/ShelfLifeCrank.generated.h": {
+    "mtime": 1795821558.153628,
+    "seen": 1795825006.0740824,
+    "ast_hash": "5a12c5bbeb5a0cc5004370eed5d53794",
+    "semantic_hash": ""
+  },
+  "Intermediate/Build/Win64/UnrealEditor/Inc/ShelfLife/UHT/ShelfLifeFaceAnimatorComponent.gen.cpp": {
+    "mtime": 1795822181.6065023,
+    "seen": 1795825006.0740829,
+    "ast_hash": "9b0df5792d6e0e693d875a585add54f2",
+    "semantic_hash": ""
+  },
+  "Intermediate/Build/Win64/UnrealEditor/Inc/ShelfLife/UHT/ShelfLifeFaceAnimatorComponent.generated.h": {
+    "mtime": 1795822181.6055012,
+    "seen": 1795825006.0740838,
+    "ast_hash": "e5e045f062b015ff0d4e67b545a18352",
+    "semantic_hash": ""
+  },
+  "Intermediate/Build/Win64/UnrealEditor/Inc/ShelfLife/UHT/ShelfLifeGate.gen.cpp": {
+    "mtime": 1795821495.9398246,
+    "seen": 1795825006.0740845,
+    "ast_hash": "7b6c2cd51846a45c2691915caa313946",
+    "semantic_hash": ""
+  },
+  "Intermediate/Build/Win64/UnrealEditor/Inc/ShelfLife/UHT/ShelfLifeGate.generated.h": {
+    "mtime": 1795821495.9398246,
+    "seen": 1795825006.074086,
+    "ast_hash": "c9d56f365e774f7332d8afa87c812a2e",
+    "semantic_hash": ""
+  },
+  "Intermediate/Build/Win64/UnrealEditor/Inc/ShelfLife/UHT/ShelfLifeGravityZone.gen.cpp": {
+    "mtime": 1795821495.908269,
+    "seen": 1795825006.074087,
+    "ast_hash": "cf0d68f9e18f8eae6c9127d4c34ee24c",
+    "semantic_hash": ""
+  },
+  "Intermediate/Build/Win64/UnrealEditor/Inc/ShelfLife/UHT/ShelfLifeGravityZone.generated.h": {
+    "mtime": 1795821495.908269,
+    "seen": 1795825006.0740876,
+    "ast_hash": "b6eb34c45fd749a503031d2a4790bc31",
+    "semantic_hash": ""
+  },
+  "Intermediate/Build/Win64/UnrealEditor/Inc/ShelfLife/UHT/ShelfLifeInputConfig.gen.cpp": {
+    "mtime": 1795822181.5899892,
+    "seen": 1795825006.0740883,
+    "ast_hash": "fd3c768980f846ccdcb4b42c23b0df75",
+    "semantic_hash": ""
+  },
+  "Intermediate/Build/Win64/UnrealEditor/Inc/ShelfLife/UHT/ShelfLifeInputConfig.generated.h": {
+    "mtime": 1795822181.5889888,
+    "seen": 1795825006.0740893,
+    "ast_hash": "7091e91cfb1f6abd4608174e8d64c5db",
+    "semantic_hash": ""
+  },
+  "Intermediate/Build/Win64/UnrealEditor/Inc/ShelfLife/UHT/ShelfLifeInteractable.gen.cpp": {
+    "mtime": 1795821495.9096668,
+    "seen": 1795825006.07409,
+    "ast_hash": "cc42eeac519b318688c338bae6b63241",
+    "semantic_hash": ""
+  },
+  "Intermediate/Build/Win64/UnrealEditor/Inc/ShelfLife/UHT/ShelfLifeInteractable.generated.h": {
+    "mtime": 1795821558.1358244,
+    "seen": 1795825006.074091,
+    "ast_hash": "6409d6b7748d2c7baca1009c072d0e49",
+    "semantic_hash": ""
+  },
+  "Intermediate/Build/Win64/UnrealEditor/Inc/ShelfLife/UHT/ShelfLifeInteractorComponent.gen.cpp": {
+    "mtime": 1795821495.8717535,
+    "seen": 1795825006.0740917,
+    "ast_hash": "9bc0b5f440b86acd3e703384dc8ef9b0",
+    "semantic_hash": ""
+  },
+  "Intermediate/Build/Win64/UnrealEditor/Inc/ShelfLife/UHT/ShelfLifeInteractorComponent.generated.h": {
+    "mtime": 1795821495.8707533,
+    "seen": 1795825006.0740929,
+    "ast_hash": "0423ef6ffd63a1afcea0ee42425be06f",
+    "semantic_hash": ""
+  },
+  "Intermediate/Build/Win64/UnrealEditor/Inc/ShelfLife/UHT/ShelfLifeKeyCabinet.gen.cpp": {
+    "mtime": 1795821495.9388227,
+    "seen": 1795825006.0740938,
+    "ast_hash": "98d5d043785a6517532edbd50effc4d8",
+    "semantic_hash": ""
+  },
+  "Intermediate/Build/Win64/UnrealEditor/Inc/ShelfLife/UHT/ShelfLifeKeyCabinet.generated.h": {
+    "mtime": 1795821558.1428246,
+    "seen": 1795825006.0740945,
+    "ast_hash": "ba8990dbd4a4495ac1a832a9aee508e1",
+    "semantic_hash": ""
+  },
+  "Intermediate/Build/Win64/UnrealEditor/Inc/ShelfLife/UHT/ShelfLifeLaserLever.gen.cpp": {
+    "mtime": 1795821495.9378242,
+    "seen": 1795825006.0740952,
+    "ast_hash": "2df37c6c229a3de6f0d0093aa9d18fb5",
+    "semantic_hash": ""
+  },
+  "Intermediate/Build/Win64/UnrealEditor/Inc/ShelfLife/UHT/ShelfLifeLaserLever.generated.h": {
+    "mtime": 1795821558.1428246,
+    "seen": 1795825006.0740962,
+    "ast_hash": "cfe22fc763654edf861553b150091344",
+    "semantic_hash": ""
+  },
+  "Intermediate/Build/Win64/UnrealEditor/Inc/ShelfLife/UHT/ShelfLifeLaserTrap.gen.cpp": {
+    "mtime": 1795821495.9072683,
+    "seen": 1795825006.074097,
+    "ast_hash": "df7005868afd4bd83f72357c39f03d03",
+    "semantic_hash": ""
+  },
+  "Intermediate/Build/Win64/UnrealEditor/Inc/ShelfLife/UHT/ShelfLifeLaserTrap.generated.h": {
+    "mtime": 1795821495.906269,
+    "seen": 1795825006.0740976,
+    "ast_hash": "7447c2d6af761cbcf7445c66acc022d0",
+    "semantic_hash": ""
+  },
+  "Intermediate/Build/Win64/UnrealEditor/Inc/ShelfLife/UHT/ShelfLifeLenslingCamera.gen.cpp": {
+    "mtime": 1795821495.9368238,
+    "seen": 1795825006.0740986,
+    "ast_hash": "c4a26d6576be5addfa784ee1f58fb221",
+    "semantic_hash": ""
+  },
+  "Intermediate/Build/Win64/UnrealEditor/Inc/ShelfLife/UHT/ShelfLifeLenslingCamera.generated.h": {
+    "mtime": 1795821558.1418252,
+    "seen": 1795825006.0740995,
+    "ast_hash": "843ff4320ead8851452e7cea506860df",
+    "semantic_hash": ""
+  },
+  "Intermediate/Build/Win64/UnrealEditor/Inc/ShelfLife/UHT/ShelfLifeMusicComponent.gen.cpp": {
+    "mtime": 1795822181.6074479,
+    "seen": 1795825006.0741003,
+    "ast_hash": "c449ecbac9334b0e33c799089ba32bdb",
+    "semantic_hash": ""
+  },
+  "Intermediate/Build/Win64/UnrealEditor/Inc/ShelfLife/UHT/ShelfLifeMusicComponent.generated.h": {
+    "mtime": 1795822181.6065023,
+    "seen": 1795825006.074101,
+    "ast_hash": "e2a676761dc6d68840a37f024e02daab",
+    "semantic_hash": ""
+  },
+  "Intermediate/Build/Win64/UnrealEditor/Inc/ShelfLife/UHT/ShelfLifePendulumBrake.gen.cpp": {
+    "mtime": 1795821495.9348228,
+    "seen": 1795825006.0741014,
+    "ast_hash": "97aa142aacd766ce1b58e7289b028ad6",
+    "semantic_hash": ""
+  },
+  "Intermediate/Build/Win64/UnrealEditor/Inc/ShelfLife/UHT/ShelfLifePendulumBrake.generated.h": {
+    "mtime": 1795821558.137824,
+    "seen": 1795825006.0741022,
+    "ast_hash": "e5a1bcf7ada67d3cbb67ff58f79c9bcc",
+    "semantic_hash": ""
+  },
+  "Intermediate/Build/Win64/UnrealEditor/Inc/ShelfLife/UHT/ShelfLifePipAbilityComponent.gen.cpp": {
+    "mtime": 1795821495.8697548,
+    "seen": 1795825006.074103,
+    "ast_hash": "8f8cac9a526ddcd2a37ba49fdf42bcad",
+    "semantic_hash": ""
+  },
+  "Intermediate/Build/Win64/UnrealEditor/Inc/ShelfLife/UHT/ShelfLifePipAbilityComponent.generated.h": {
+    "mtime": 1795821558.1173494,
+    "seen": 1795825006.0741038,
+    "ast_hash": "a9b10ab5fa77625c497c8f3848400f2b",
+    "semantic_hash": ""
+  },
+  "Intermediate/Build/Win64/UnrealEditor/Inc/ShelfLife/UHT/ShelfLifeRewindComponent.gen.cpp": {
+    "mtime": 1795821495.8737547,
+    "seen": 1795825006.0741045,
+    "ast_hash": "997148fa77dc2b491963309fcb75c3f9",
+    "semantic_hash": ""
+  },
+  "Intermediate/Build/Win64/UnrealEditor/Inc/ShelfLife/UHT/ShelfLifeRewindComponent.generated.h": {
+    "mtime": 1795821495.8727534,
+    "seen": 1795825006.0741053,
+    "ast_hash": "1516e03255bd2626496a67018eacf80b",
+    "semantic_hash": ""
+  },
+  "Intermediate/Build/Win64/UnrealEditor/Inc/ShelfLife/UHT/ShelfLifeSafeDisplay.gen.cpp": {
+    "mtime": 1795821495.8952634,
+    "seen": 1795825006.0741067,
+    "ast_hash": "f941c68668a05cfaf6b919edbd6ab606",
+    "semantic_hash": ""
+  },
+  "Intermediate/Build/Win64/UnrealEditor/Inc/ShelfLife/UHT/ShelfLifeSafeDisplay.generated.h": {
+    "mtime": 1795821495.8937595,
+    "seen": 1795825006.0741074,
+    "ast_hash": "01beebf192a3898f16ee1adce39f8fe4",
+    "semantic_hash": ""
+  },
+  "Intermediate/Build/Win64/UnrealEditor/Inc/ShelfLife/UHT/ShelfLifeSensorPuck.gen.cpp": {
+    "mtime": 1795821495.8917592,
+    "seen": 1795825006.0741084,
+    "ast_hash": "a00a3675712008ee6f04dded62d3b719",
+    "semantic_hash": ""
+  },
+  "Intermediate/Build/Win64/UnrealEditor/Inc/ShelfLife/UHT/ShelfLifeSensorPuck.generated.h": {
+    "mtime": 1795821558.1328244,
+    "seen": 1795825006.074109,
+    "ast_hash": "f9eda6b4d9d809a97fd474bf6286d115",
+    "semantic_hash": ""
+  },
+  "Intermediate/Build/Win64/UnrealEditor/Inc/ShelfLife/UHT/ShelfLifeShutter.gen.cpp": {
+    "mtime": 1795821495.9266744,
+    "seen": 1795825006.07411,
+    "ast_hash": "6bb961d8795b49a83324101aabf3d654",
+    "semantic_hash": ""
+  },
+  "Intermediate/Build/Win64/UnrealEditor/Inc/ShelfLife/UHT/ShelfLifeShutter.generated.h": {
+    "mtime": 1795821558.1368244,
+    "seen": 1795825006.0741107,
+    "ast_hash": "c3dc97be8b3d94194626b4367b126412",
+    "semantic_hash": ""
+  },
+  "Intermediate/Build/Win64/UnrealEditor/Inc/ShelfLife/UHT/ShelfLifeShutterHandle.gen.cpp": {
+    "mtime": 1795821495.9106712,
+    "seen": 1795825006.0741115,
+    "ast_hash": "460543b123a4bf754a6d36a8fcd04fc4",
+    "semantic_hash": ""
+  },
+  "Intermediate/Build/Win64/UnrealEditor/Inc/ShelfLife/UHT/ShelfLifeShutterHandle.generated.h": {
+    "mtime": 1795821558.1368244,
+    "seen": 1795825006.0741124,
+    "ast_hash": "02858820d384e7f7c8b64a99dcc8650c",
+    "semantic_hash": ""
+  },
+  "Intermediate/Build/Win64/UnrealEditor/Inc/ShelfLife/UHT/ShelfLifeTimePowers.gen.cpp": {
+    "mtime": 1795821495.9096668,
+    "seen": 1795825006.0741134,
+    "ast_hash": "2ee4b32aea54952c30f4a0d14f0431ce",
+    "semantic_hash": ""
+  },
+  "Intermediate/Build/Win64/UnrealEditor/Inc/ShelfLife/UHT/ShelfLifeTimePowers.generated.h": {
+    "mtime": 1795821558.1273503,
+    "seen": 1795825006.0741143,
+    "ast_hash": "d92eff97b2a119438c4911d632ef7eed",
+    "semantic_hash": ""
+  },
+  "Intermediate/Build/Win64/UnrealEditor/Inc/ShelfLife/UHT/ShelfLifeTimeSpring.gen.cpp": {
+    "mtime": 1795821495.8937595,
+    "seen": 1795825006.074115,
+    "ast_hash": "b9da9bb21977a8f212fd6f7fc66503a0",
+    "semantic_hash": ""
+  },
+  "Intermediate/Build/Win64/UnrealEditor/Inc/ShelfLife/UHT/ShelfLifeTimeSpring.generated.h": {
+    "mtime": 1795821495.8937595,
+    "seen": 1795825006.0741158,
+    "ast_hash": "2b73c6695cfdbe6002bbb1312d83cc92",
+    "semantic_hash": ""
+  },
+  "Intermediate/Build/Win64/UnrealEditor/Inc/ShelfLife/UHT/ShelfLifeTockCharacter.gen.cpp": {
+    "mtime": 1795821495.9358246,
+    "seen": 1795825006.074117,
+    "ast_hash": "a2e891a502478dd807d1b2f19a94cb98",
+    "semantic_hash": ""
+  },
+  "Intermediate/Build/Win64/UnrealEditor/Inc/ShelfLife/UHT/ShelfLifeTockCharacter.generated.h": {
+    "mtime": 1795821495.9358246,
+    "seen": 1795825006.0741177,
+    "ast_hash": "1668f204850bb9a21855c750554999a3",
+    "semantic_hash": ""
+  },
+  "Intermediate/Build/Win64/UnrealEditor/Inc/ShelfLife/UHT/ShelfLifeTremorMat.gen.cpp": {
+    "mtime": 1795821495.89276,
+    "seen": 1795825006.0741184,
+    "ast_hash": "ebaac04252ce4e204d473c498318fb28",
+    "semantic_hash": ""
+  },
+  "Intermediate/Build/Win64/UnrealEditor/Inc/ShelfLife/UHT/ShelfLifeTremorMat.generated.h": {
+    "mtime": 1795821495.89276,
+    "seen": 1795825006.074119,
+    "ast_hash": "ad717542c8f387e3b9bdf8137a299f91",
+    "semantic_hash": ""
+  },
+  "Intermediate/Build/Win64/UnrealEditor/Inc/ShelfLife/UHT/ShelfLifeWatchwork.gen.cpp": {
+    "mtime": 1795821495.908269,
+    "seen": 1795825006.07412,
+    "ast_hash": "8236d516f49eb15047b2e3550e1d0bdd",
+    "semantic_hash": ""
+  },
+  "Intermediate/Build/Win64/UnrealEditor/Inc/ShelfLife/UHT/ShelfLifeWatchwork.generated.h": {
+    "mtime": 1795821558.1263497,
+    "seen": 1795825006.0741212,
+    "ast_hash": "7b9f4215653ff502953191e6d219a46c",
+    "semantic_hash": ""
+  },
+  "Intermediate/Build/Win64/UnrealEditor/Inc/ShelfLife/UHT/ShelfLifeWatchworkTypes.gen.cpp": {
+    "mtime": 1795822937.4057102,
+    "seen": 1795825006.074122,
+    "ast_hash": "c57be23e4c284e8b2fc8f98bb4630713",
+    "semantic_hash": ""
+  },
+  "Intermediate/Build/Win64/UnrealEditor/Inc/ShelfLife/UHT/ShelfLifeWatchworkTypes.generated.h": {
+    "mtime": 1795821495.8383117,
+    "seen": 1795825006.074123,
+    "ast_hash": "cc04e84f78e657a18170e6798a4d0065",
+    "semantic_hash": ""
+  },
+  "Intermediate/Build/Win64/UnrealEditor/Inc/ShelfLife/UHT/ShelfLifeWindUpDecoy.gen.cpp": {
+    "mtime": 1795822937.4428432,
+    "seen": 1795825006.0741353,
+    "ast_hash": "85c73b4eb250ee128b8e20ef4910d12b",
+    "semantic_hash": ""
+  },
+  "Intermediate/Build/Win64/UnrealEditor/Inc/ShelfLife/UHT/ShelfLifeWindUpDecoy.generated.h": {
+    "mtime": 1795821495.9408245,
+    "seen": 1795825006.0741363,
+    "ast_hash": "b64aaa5998433dd6617a8603d265fbb6",
+    "semantic_hash": ""
+  },
+  "Intermediate/Build/Win64/UnrealEditor/Inc/ShelfLife/UHT/ShelfLifeWindingKey.gen.cpp": {
+    "mtime": 1795821495.9358246,
+    "seen": 1795825006.074137,
+    "ast_hash": "566d0aed71e5e383058fff54552f82f5",
+    "semantic_hash": ""
+  },
+  "Intermediate/Build/Win64/UnrealEditor/Inc/ShelfLife/UHT/ShelfLifeWindingKey.generated.h": {
+    "mtime": 1795821558.1388237,
+    "seen": 1795825006.0741382,
+    "ast_hash": "940b45f990928058b2d0ed0251db01e9",
+    "semantic_hash": ""
+  },
+  "Intermediate/Build/Win64/x64/UnrealEditor/Development/ShelfLifeDev/Definitions.ShelfLifeDev.h": {
+    "mtime": 1795822453.7036088,
+    "seen": 1795825006.0765183,
+    "ast_hash": "2ea1611826a10ce2b57d8d1fc887f145",
+    "semantic_hash": ""
+  },
+  "Intermediate/Build/Win64/x64/UnrealEditor/Development/ShelfLifeDev/Definitions.h": {
+    "mtime": 1795824753.8398678,
+    "seen": 1795825006.07652,
+    "ast_hash": "79cef51f6b638a0cbf455aae21bb6833",
+    "semantic_hash": ""
+  },
+  "Intermediate/Build/Win64/x64/UnrealEditor/Development/ShelfLifeDev/LiveCodingInfo.json": {
+    "mtime": 1795822453.711479,
+    "seen": 1795825006.0765212,
+    "ast_hash": "841684a44a38b662b4bc3f5630afff40",
+    "semantic_hash": ""
+  },
+  "Intermediate/Build/Win64/x64/UnrealEditor/Development/ShelfLifeDev/Module.ShelfLifeDev.gen.cpp": {
+    "mtime": 1795822453.7084794,
+    "seen": 1795825006.076523,
+    "ast_hash": "4e3683887fa958d2a5afc2e199792e75",
+    "semantic_hash": ""
+  },
+  "Intermediate/Build/Win64/x64/UnrealEditor/Development/ShelfLifeDev/Module.ShelfLifeDev.gen.cpp.dep.json": {
+    "mtime": 1795824934.4476192,
+    "seen": 1795825006.076524,
+    "ast_hash": "602f40c4d9db2c07492a71b79aeed255",
+    "semantic_hash": ""
+  },
+  "Intermediate/Build/Win64/x64/UnrealEditor/Development/ShelfLifeDev/PerModuleInline.gen.cpp": {
+    "mtime": 1795822453.7036088,
+    "seen": 1795825006.0765252,
+    "ast_hash": "5d6e07170664982b5c7edb34f90b753d",
+    "semantic_hash": ""
+  },
+  "Intermediate/Build/Win64/x64/UnrealEditor/Development/ShelfLifeDev/PerModuleInline.gen.cpp.dep.json": {
+    "mtime": 1795824935.0285475,
+    "seen": 1795825006.0765264,
+    "ast_hash": "d4e11790093403ef746d4b7e25c37292",
+    "semantic_hash": ""
+  },
+  "Intermediate/Build/Win64/x64/UnrealEditor/Development/ShelfLifeDev/ShelfLifeDemoAutopilotComponent.cpp.dep.json": {
+    "mtime": 1795831212.563711,
+    "seen": 1795831441.5351808,
+    "ast_hash": "1c46ba31552b1f4ab3e04481bdddba53",
+    "semantic_hash": ""
+  },
+  "Intermediate/Build/Win64/x64/UnrealEditor/Development/ShelfLifeDev/ShelfLifeDevModule.cpp.dep.json": {
+    "mtime": 1795824935.7828114,
+    "seen": 1795825006.0765288,
+    "ast_hash": "26854ec97a69a67a5d5a50567f2212a2",
+    "semantic_hash": ""
+  },
+  "Intermediate/Build/Win64/x64/UnrealEditor/Development/ShelfLifeDev/ShelfLifeSmokeTestComponent.cpp.dep.json": {
+    "mtime": 1795831213.2089446,
+    "seen": 1795831441.5352557,
+    "ast_hash": "94b9d53bbe08d21acd48c97093a98173",
+    "semantic_hash": ""
+  },
+  "Intermediate/Build/Win64/x64/UnrealEditor/Development/ShelfLifeDev/ShelfLifeSplitTestComponent.cpp.dep.json": {
+    "mtime": 1795831213.1639106,
+    "seen": 1795831441.5352569,
+    "ast_hash": "de8630c5b6c7d65068c4e3a628390a49",
+    "semantic_hash": ""
+  },
+  "Intermediate/Build/Win64/x64/UnrealEditor/Development/ShelfLife/Definitions.h": {
+    "mtime": 1795824753.8398678,
+    "seen": 1795825006.0766373,
+    "ast_hash": "a0d0a59d5a7541be5be079cac2890b99",
+    "semantic_hash": ""
+  },
+  "Intermediate/Build/Win64/x64/UnrealEditor/Development/ShelfLife/Module.ShelfLife.cpp": {
+    "mtime": 1795822180.5971131,
+    "seen": 1795825006.07664,
+    "ast_hash": "e135fae4ed816c38d9cecb9a3551ead2",
+    "semantic_hash": ""
+  },
+  "Intermediate/Build/Win64/x64/UnrealEditor/Development/ShelfLife/Module.ShelfLife.cpp.dep.json": {
+    "mtime": 1795831199.527862,
+    "seen": 1795831441.5355496,
+    "ast_hash": "e0a2e7ac88f4f8a1fc76c8efd62e9325",
+    "semantic_hash": ""
+  },
+  "Intermediate/Build/Win64/x64/UnrealEditor/Development/ShelfLife/SShelfLifeHUD.cpp.dep.json": {
+    "mtime": 1795831201.483724,
+    "seen": 1795831441.5360842,
+    "ast_hash": "d7dfbcbdacea4b64f92e9830766b7c4e",
+    "semantic_hash": ""
+  },
+  "Intermediate/Build/Win64/x64/UnrealEditor/Development/ShelfLife/SShelfLifeRadial.cpp.dep.json": {
+    "mtime": 1795824910.1246004,
+    "seen": 1795825006.0767639,
+    "ast_hash": "b1047c1d7426c10948520dc4fd069064",
+    "semantic_hash": ""
+  },
+  "Intermediate/Build/Win64/x64/UnrealEditor/Development/ShelfLife/ShelfLifeCameraRigComponent.cpp.dep.json": {
+    "mtime": 1795824910.9099648,
+    "seen": 1795825006.0769606,
+    "ast_hash": "26f37f535630e97104886e30ae0b207c",
+    "semantic_hash": ""
+  },
+  "Intermediate/Build/Win64/x64/UnrealEditor/Development/ShelfLife/ShelfLifeCoopDirector.cpp.dep.json": {
+    "mtime": 1795831201.2468224,
+    "seen": 1795831441.5364604,
+    "ast_hash": "86ec5ccc5d3715a6870144e7f643894a",
+    "semantic_hash": ""
+  },
+  "Intermediate/Build/Win64/x64/UnrealEditor/Development/ShelfLife/ShelfLifeCoopDirectorBeats.cpp.dep.json": {
+    "mtime": 1795822457.2983146,
+    "seen": 1795825006.0770628,
+    "ast_hash": "24692840f7a0a95c7a530bbdec71ae07",
+    "semantic_hash": ""
+  },
+  "Intermediate/Build/Win64/x64/UnrealEditor/Development/ShelfLife/ShelfLifeCoopDirectorCinematics.cpp.dep.json": {
+    "mtime": 1795831201.2308102,
+    "seen": 1795831441.5365412,
+    "ast_hash": "b1060067cd0f419ff82e231d48938ce6",
+    "semantic_hash": ""
+  },
+  "Intermediate/Build/Win64/x64/UnrealEditor/Development/ShelfLife/ShelfLifeCoopDirectorDemo.cpp.dep.json": {
+    "mtime": 1795822186.2841084,
+    "seen": 1795825006.0770657,
+    "ast_hash": "47c22fded234f3c347630a16ba39e8aa",
+    "semantic_hash": ""
+  },
+  "Intermediate/Build/Win64/x64/UnrealEditor/Development/ShelfLife/ShelfLifeCoopDirectorHUD.cpp.dep.json": {
+    "mtime": 1795831201.1897595,
+    "seen": 1795831441.5366158,
+    "ast_hash": "5113f6ebedb0802b58ebc0bd07bf947f",
+    "semantic_hash": ""
+  },
+  "Intermediate/Build/Win64/x64/UnrealEditor/Development/ShelfLife/ShelfLifeCoopDirectorNarrative.cpp.dep.json": {
+    "mtime": 1795831203.8811507,
+    "seen": 1795831441.5366175,
+    "ast_hash": "0b0376c8e707152e511601164e4fdd26",
+    "semantic_hash": ""
+  },
+  "Intermediate/Build/Win64/x64/UnrealEditor/Development/ShelfLife/ShelfLifeCoopDirectorObjectives.cpp.dep.json": {
+    "mtime": 1795831205.7280607,
+    "seen": 1795831441.5366185,
+    "ast_hash": "c340d97ca325e764c1968830112618fa",
+    "semantic_hash": ""
+  },
+  "Intermediate/Build/Win64/x64/UnrealEditor/Development/ShelfLife/ShelfLifeCoopDirectorPlay.cpp.dep.json": {
+    "mtime": 1795831206.2260485,
+    "seen": 1795831441.5366194,
+    "ast_hash": "bde683be04942e9591061eb2b3174cd5",
+    "semantic_hash": ""
+  },
+  "Intermediate/Build/Win64/x64/UnrealEditor/Development/ShelfLife/ShelfLifeCrank.cpp.dep.json": {
+    "mtime": 1795824917.6849525,
+    "seen": 1795825006.0770714,
+    "ast_hash": "de632253e85ddb8073cf21573096473c",
+    "semantic_hash": ""
+  },
+  "Intermediate/Build/Win64/x64/UnrealEditor/Development/ShelfLife/ShelfLifeFaceAnimatorComponent.cpp.dep.json": {
+    "mtime": 1795831204.3564796,
+    "seen": 1795831441.5369132,
+    "ast_hash": "4fa33a5bed7671180e702008b7cb8c2d",
+    "semantic_hash": ""
+  },
+  "Intermediate/Build/Win64/x64/UnrealEditor/Development/ShelfLife/ShelfLifeGate.cpp.dep.json": {
+    "mtime": 1795824920.2927382,
+    "seen": 1795825006.0773365,
+    "ast_hash": "6591724911133181b7abf26ebe3f3b15",
+    "semantic_hash": ""
+  },
+  "Intermediate/Build/Win64/x64/UnrealEditor/Development/ShelfLife/ShelfLifeGravityZone.cpp.dep.json": {
+    "mtime": 1795824920.777854,
+    "seen": 1795825006.0773375,
+    "ast_hash": "b6cec16b11f63c08dcb51f64bd187781",
+    "semantic_hash": ""
+  },
+  "Intermediate/Build/Win64/x64/UnrealEditor/Development/ShelfLife/ShelfLifeInputConfig.cpp.dep.json": {
+    "mtime": 1795824919.7645266,
+    "seen": 1795825006.0773387,
+    "ast_hash": "4c40ee79b219a5c5bbb6a68b1f3be989",
+    "semantic_hash": ""
+  },
+  "Intermediate/Build/Win64/x64/UnrealEditor/Development/ShelfLife/ShelfLifeInteractable.cpp.dep.json": {
+    "mtime": 1795824921.371986,
+    "seen": 1795825006.0773392,
+    "ast_hash": "2f0f13a38bc7694093feafdce13aaace",
+    "semantic_hash": ""
+  },
+  "Intermediate/Build/Win64/x64/UnrealEditor/Development/ShelfLife/ShelfLifeInteractorComponent.cpp.dep.json": {
+    "mtime": 1795831206.898628,
+    "seen": 1795831441.5372806,
+    "ast_hash": "c77b5823e0363ddbd60f9c8616a2df3b",
+    "semantic_hash": ""
+  },
+  "Intermediate/Build/Win64/x64/UnrealEditor/Development/ShelfLife/ShelfLifeKeyCabinet.cpp.dep.json": {
+    "mtime": 1795824922.762909,
+    "seen": 1795825006.077341,
+    "ast_hash": "a6e0ac98c1d97037594c1581b0b588b5",
+    "semantic_hash": ""
+  },
+  "Intermediate/Build/Win64/x64/UnrealEditor/Development/ShelfLife/ShelfLifeLaserLever.cpp.dep.json": {
+    "mtime": 1795831207.383437,
+    "seen": 1795831441.5373533,
+    "ast_hash": "c9303063b7d53bf4706c552ab2b1528f",
+    "semantic_hash": ""
+  },
+  "Intermediate/Build/Win64/x64/UnrealEditor/Development/ShelfLife/ShelfLifeLaserTrap.cpp.dep.json": {
+    "mtime": 1795824923.8145857,
+    "seen": 1795825006.077343,
+    "ast_hash": "ad4f0ff02d119e386660bdb63967c404",
+    "semantic_hash": ""
+  },
+  "Intermediate/Build/Win64/x64/UnrealEditor/Development/ShelfLife/ShelfLifeLenslingCamera.cpp.dep.json": {
+    "mtime": 1795824924.4339578,
+    "seen": 1795825006.077344,
+    "ast_hash": "faab109250ebc7c77f177131e519a97a",
+    "semantic_hash": ""
+  },
+  "Intermediate/Build/Win64/x64/UnrealEditor/Development/ShelfLife/ShelfLifeModule.cpp.dep.json": {
+    "mtime": 1795824923.403121,
+    "seen": 1795825006.0773444,
+    "ast_hash": "d8599c94f848be2a338f0afa95da9b54",
+    "semantic_hash": ""
+  },
+  "Intermediate/Build/Win64/x64/UnrealEditor/Development/ShelfLife/ShelfLifeMusicComponent.cpp.dep.json": {
+    "mtime": 1795824924.583713,
+    "seen": 1795825006.0773456,
+    "ast_hash": "5fbb2feb72369a2d24875344be6d3586",
+    "semantic_hash": ""
+  },
+  "Intermediate/Build/Win64/x64/UnrealEditor/Development/ShelfLife/ShelfLifePendulumBrake.cpp.dep.json": {
+    "mtime": 1795831207.552193,
+    "seen": 1795831441.5376434,
+    "ast_hash": "45bcaccc0eb816c897b01c67dc8583fc",
+    "semantic_hash": ""
+  },
+  "Intermediate/Build/Win64/x64/UnrealEditor/Development/ShelfLife/ShelfLifePipAbilityComponent.cpp.dep.json": {
+    "mtime": 1795831209.7903523,
+    "seen": 1795831441.5376446,
+    "ast_hash": "72dc4f58a055c2c529adf3867d6933eb",
+    "semantic_hash": ""
+  },
+  "Intermediate/Build/Win64/x64/UnrealEditor/Development/ShelfLife/ShelfLifeRewindComponent.cpp.dep.json": {
+    "mtime": 1795824927.036681,
+    "seen": 1795825006.0773475,
+    "ast_hash": "bdfb0bcd229a6f26ef1dd3797cff94f5",
+    "semantic_hash": ""
+  },
+  "Intermediate/Build/Win64/x64/UnrealEditor/Development/ShelfLife/ShelfLifeSafeDisplay.cpp.dep.json": {
+    "mtime": 1795824927.472311,
+    "seen": 1795825006.0773487,
+    "ast_hash": "24e822fff67c4d34c8529d305304427a",
+    "semantic_hash": ""
+  },
+  "Intermediate/Build/Win64/x64/UnrealEditor/Development/ShelfLife/ShelfLifeSensorPuck.cpp.dep.json": {
+    "mtime": 1795824927.8249333,
+    "seen": 1795825006.0773494,
+    "ast_hash": "27ff154ecf063fd57f125c1bff60f3aa",
+    "semantic_hash": ""
+  },
+  "Intermediate/Build/Win64/x64/UnrealEditor/Development/ShelfLife/ShelfLifeShutter.cpp.dep.json": {
+    "mtime": 1795824929.3760173,
+    "seen": 1795825006.0773501,
+    "ast_hash": "c3fe705cf1ee429905eb3f6bc32a4fff",
+    "semantic_hash": ""
+  },
+  "Intermediate/Build/Win64/x64/UnrealEditor/Development/ShelfLife/ShelfLifeShutterHandle.cpp.dep.json": {
+    "mtime": 1795831209.7538557,
+    "seen": 1795831441.5379357,
+    "ast_hash": "644099180d08ac7c1c0c6a981bc3762a",
+    "semantic_hash": ""
+  },
+  "Intermediate/Build/Win64/x64/UnrealEditor/Development/ShelfLife/ShelfLifeStealthLibrary.cpp.dep.json": {
+    "mtime": 1795824930.443107,
+    "seen": 1795825006.0773516,
+    "ast_hash": "7ed42c059e76020b6959b0391af4f01d",
+    "semantic_hash": ""
+  },
+  "Intermediate/Build/Win64/x64/UnrealEditor/Development/ShelfLife/ShelfLifeTimePowers.cpp.dep.json": {
+    "mtime": 1795831210.2479248,
+    "seen": 1795831441.5380902,
+    "ast_hash": "2149330b068182a500406f53c88e7cfc",
+    "semantic_hash": ""
+  },
+  "Intermediate/Build/Win64/x64/UnrealEditor/Development/ShelfLife/ShelfLifeTimeSpring.cpp.dep.json": {
+    "mtime": 1795824931.0718753,
+    "seen": 1795825006.077432,
+    "ast_hash": "e90c47bb468a85f757a2461120349315",
+    "semantic_hash": ""
+  },
+  "Intermediate/Build/Win64/x64/UnrealEditor/Development/ShelfLife/ShelfLifeTockCharacter.cpp.dep.json": {
+    "mtime": 1795824932.511831,
+    "seen": 1795825006.0774326,
+    "ast_hash": "fe558e505bdc70aa4f6edcd8b578a000",
+    "semantic_hash": ""
+  },
+  "Intermediate/Build/Win64/x64/UnrealEditor/Development/ShelfLife/ShelfLifeTremorMat.cpp.dep.json": {
+    "mtime": 1795824933.09868,
+    "seen": 1795825006.07751,
+    "ast_hash": "ecb470fdffb76d3be0355432c2176228",
+    "semantic_hash": ""
+  },
+  "Intermediate/Build/Win64/x64/UnrealEditor/Development/ShelfLife/ShelfLifeWatchwork.cpp.dep.json": {
+    "mtime": 1795831210.5534565,
+    "seen": 1795831441.53839,
+    "ast_hash": "17ab6a1d17010c895634cbe41de6b704",
+    "semantic_hash": ""
+  },
+  "Intermediate/Build/Win64/x64/UnrealEditor/Development/ShelfLife/ShelfLifeWindUpDecoy.cpp.dep.json": {
+    "mtime": 1795824933.7044785,
+    "seen": 1795825006.0775125,
+    "ast_hash": "d93c79de17d11ddfcfc49a20f2e15841",
+    "semantic_hash": ""
+  },
+  "Intermediate/Build/Win64/x64/UnrealEditor/Development/ShelfLife/ShelfLifeWindingKey.cpp.dep.json": {
+    "mtime": 1795831210.7081246,
+    "seen": 1795831441.5384629,
+    "ast_hash": "ef359c025a2e33a975bf5e7d8ed19177",
+    "semantic_hash": ""
+  },
+  "Plugins/GameCore/Intermediate/Build/Win64/x64/UnrealEditor/Development/GameCoreEditor/Definitions.h": {
+    "mtime": 1795824753.8398678,
+    "seen": 1795825006.081134,
+    "ast_hash": "1fab94b64231f7e3fe1c25043b8676eb",
+    "semantic_hash": ""
+  },
+  "Plugins/GameCore/Intermediate/Build/Win64/x64/UnrealEditor/Development/GameCoreEditor/Module.GameCoreEditor.gen.cpp": {
+    "mtime": 1795824753.881969,
+    "seen": 1795825006.0812323,
+    "ast_hash": "a6881a3783c6904bc54755a0008e3c64",
+    "semantic_hash": ""
+  },
+  "Plugins/GameCore/Intermediate/Build/Win64/x64/UnrealEditor/Development/GameCoreEditor/Module.GameCoreEditor.gen.cpp.dep.json": {
+    "mtime": 1795824846.428469,
+    "seen": 1795825006.0812335,
+    "ast_hash": "f53dc010eff7069274b9a8a6bf1a301d",
+    "semantic_hash": ""
+  },
+  "Plugins/GameCore/Intermediate/Build/Win64/x64/UnrealEditor/Development/GameCoreEditor/PerModuleInline.gen.cpp.dep.json": {
+    "mtime": 1795824844.0274508,
+    "seen": 1795825006.0813153,
+    "ast_hash": "32055ef5a13600584c6c41c6676ef324",
+    "semantic_hash": ""
+  },
+  "Plugins/GameCore/Intermediate/Build/Win64/x64/UnrealEditor/Development/GameCore/Definitions.h": {
+    "mtime": 1795824753.8398678,
+    "seen": 1795825006.0814002,
+    "ast_hash": "a329fea49befa7115c499d0e786bf2c6",
+    "semantic_hash": ""
+  },
+  "Plugins/GameCore/Intermediate/Build/Win64/x64/UnrealEditor/Development/GameCore/Module.GameCore.gen.cpp": {
+    "mtime": 1795824753.881969,
+    "seen": 1795825006.0814836,
+    "ast_hash": "ba87948d2ee456d158e7b0c8a5a4d290",
+    "semantic_hash": ""
+  },
+  "Plugins/GameCore/Intermediate/Build/Win64/x64/UnrealEditor/Development/GameCore/Module.GameCore.gen.cpp.dep.json": {
+    "mtime": 1795824768.7630072,
+    "seen": 1795825006.0814846,
+    "ast_hash": "285dad764065fdc96a49285a8c3296e6",
+    "semantic_hash": ""
+  },
+  "Plugins/GameCore/Intermediate/Build/Win64/x64/UnrealEditor/Development/GameCore/PerModuleInline.gen.cpp.dep.json": {
+    "mtime": 1795824757.8962085,
+    "seen": 1795825006.0815642,
+    "ast_hash": "bf4e60e31ab268dc6e76e468151af9d1",
+    "semantic_hash": ""
+  },
+  "Scripts/Run-SmokeTest.ps1": {
+    "mtime": 1795821625.5681486,
+    "seen": 1795825006.0864913,
+    "ast_hash": "24ef6d578d9b45f3c4345973000ed3a7",
+    "semantic_hash": ""
+  },
+  "Source/ShelfLifeDev/Private/ShelfLifeDemoAutopilotComponent.cpp": {
+    "mtime": 1795822469.8611643,
+    "seen": 1795825006.0867085,
+    "ast_hash": "c5f6d94bab19ab1c585162e5d526644f",
+    "semantic_hash": ""
+  },
+  "Source/ShelfLifeDev/Private/ShelfLifeDemoAutopilotComponent.h": {
+    "mtime": 1795822418.8847313,
+    "seen": 1795825006.0867097,
+    "ast_hash": "cc4efc1f28ddcaba9d48b97fb3612090",
+    "semantic_hash": ""
+  },
+  "Source/ShelfLifeDev/Private/ShelfLifeDevModule.cpp": {
+    "mtime": 1795822448.0469556,
+    "seen": 1795825006.0867107,
+    "ast_hash": "8737901bc0202b72659ac1b047c45b9c",
+    "semantic_hash": ""
+  },
+  "Source/ShelfLifeDev/Private/ShelfLifeSmokeTestComponent.cpp": {
+    "mtime": 1795824857.7820752,
+    "seen": 1795825006.0867116,
+    "ast_hash": "aa3cfce15c8e6d73fc299c1ebda9534f",
+    "semantic_hash": ""
+  },
+  "Source/ShelfLifeDev/Private/ShelfLifeSmokeTestComponent.h": {
+    "mtime": 1795822418.8837285,
+    "seen": 1795825006.0867126,
+    "ast_hash": "27d2c41b8f2077af28768bfcf66a722e",
+    "semantic_hash": ""
+  },
+  "Source/ShelfLifeDev/Private/ShelfLifeSplitTestComponent.cpp": {
+    "mtime": 1795824882.1956403,
+    "seen": 1795825006.0867138,
+    "ast_hash": "ba5ce23950aae9ee81999f6cee1a02f4",
+    "semantic_hash": ""
+  },
+  "Source/ShelfLifeDev/Private/ShelfLifeSplitTestComponent.h": {
+    "mtime": 1795822418.8847313,
+    "seen": 1795825006.0867152,
+    "ast_hash": "46460850c80c8afc60c35937a8b25fbd",
+    "semantic_hash": ""
+  },
+  "Source/ShelfLifeDev/ShelfLifeDev.Build.cs": {
+    "mtime": 1795822448.0329516,
+    "seen": 1795825006.086716,
+    "ast_hash": "635343674012774d2a0c0c11bd05ac45",
+    "semantic_hash": ""
+  },
+  "Source/ShelfLife/Private/Characters/ShelfLifePipAbilityComponent.cpp": {
+    "mtime": 1795830987.7583022,
+    "seen": 1795831441.5526671,
+    "ast_hash": "2db36cbe8f62f37abe326d59b3e04204",
+    "semantic_hash": ""
+  },
+  "Source/ShelfLife/Private/Characters/ShelfLifeTockCharacter.cpp": {
+    "mtime": 1795821460.0276358,
+    "seen": 1795825006.0867863,
+    "ast_hash": "d19b43973bd81edc41c8b96e2509e57e",
+    "semantic_hash": ""
+  },
+  "Source/ShelfLife/Private/Characters/ShelfLifeWindUpDecoy.cpp": {
+    "mtime": 1795821460.013634,
+    "seen": 1795825006.0867872,
+    "ast_hash": "766de981a85a9b7f9a2996866fd4488f",
+    "semantic_hash": ""
+  },
+  "Source/ShelfLife/Private/Coop/ShelfLifeCoopDirector.cpp": {
+    "mtime": 1795830983.3952563,
+    "seen": 1795831441.5528755,
+    "ast_hash": "4e4c4b6d6fba4f3c1a0dd311b36be2d7",
+    "semantic_hash": ""
+  },
+  "Source/ShelfLife/Private/Coop/ShelfLifeCoopDirectorCinematics.cpp": {
+    "mtime": 1795830983.3962555,
+    "seen": 1795831441.5528777,
+    "ast_hash": "5a69c03a93faf8e914c8b8015724cb30",
+    "semantic_hash": ""
+  },
+  "Source/ShelfLife/Private/Coop/ShelfLifeCoopDirectorHUD.cpp": {
+    "mtime": 1795830987.8416913,
+    "seen": 1795831441.5528793,
+    "ast_hash": "5ffb85588da5d92aa99f4b8f9b10df4e",
+    "semantic_hash": ""
+  },
+  "Source/ShelfLife/Private/Coop/ShelfLifeCoopDirectorNarrative.cpp": {
+    "mtime": 1795822626.4599283,
+    "seen": 1795825006.0867906,
+    "ast_hash": "2fe6d9bcc935d13d199bd336eba77efa",
+    "semantic_hash": ""
+  },
+  "Source/ShelfLife/Private/Coop/ShelfLifeCoopDirectorObjectives.cpp": {
+    "mtime": 1795830987.905264,
+    "seen": 1795831441.5529847,
+    "ast_hash": "6f1cd5c2f2ead25fd01f673c2e4afed3",
+    "semantic_hash": ""
+  },
+  "Source/ShelfLife/Private/Coop/ShelfLifeCoopDirectorPlay.cpp": {
+    "mtime": 1795830987.9466014,
+    "seen": 1795831441.5529866,
+    "ast_hash": "da419c0da21b413b09c64f6363fab9e5",
+    "semantic_hash": ""
+  },
+  "Source/ShelfLife/Private/Coop/ShelfLifeInputConfig.cpp": {
+    "mtime": 1795822418.7856555,
+    "seen": 1795825006.086793,
+    "ast_hash": "5f44e9e02440320ec11f88076a110dea",
+    "semantic_hash": ""
+  },
+  "Source/ShelfLife/Private/FX/ShelfLifeFX.cpp": {
+    "mtime": 1795821460.036636,
+    "seen": 1795825006.0867937,
+    "ast_hash": "cb5bf5ea3f7278db9290f64bb6e9d088",
+    "semantic_hash": ""
+  },
+  "Source/ShelfLife/Private/Interaction/ShelfLifeInteractable.cpp": {
+    "mtime": 1795821587.30064,
+    "seen": 1795825006.0867946,
+    "ast_hash": "59a7f2ab5b7da1000daa38b5a341c7ab",
+    "semantic_hash": ""
+  },
+  "Source/ShelfLife/Private/Interaction/ShelfLifeInteractorComponent.cpp": {
+    "mtime": 1795821459.9915218,
+    "seen": 1795825006.086795,
+    "ast_hash": "269c947369ab7ca07d899d332ed98498",
+    "semantic_hash": ""
+  },
+  "Source/ShelfLife/Private/Presentation/ShelfLifeCameraRigComponent.cpp": {
+    "mtime": 1795821999.5417595,
+    "seen": 1795825006.0867958,
+    "ast_hash": "5e47a9bc0b827df344d61c1185cfd794",
+    "semantic_hash": ""
+  },
+  "Source/ShelfLife/Private/Presentation/ShelfLifeFaceAnimatorComponent.cpp": {
+    "mtime": 1795821949.3937826,
+    "seen": 1795825006.0867963,
+    "ast_hash": "cd22ce59b9a455d76e87f90b48ddd848",
+    "semantic_hash": ""
+  },
+  "Source/ShelfLife/Private/Presentation/ShelfLifeMusicComponent.cpp": {
+    "mtime": 1795821914.1630418,
+    "seen": 1795825006.086797,
+    "ast_hash": "bb5e64a207dc6f92d67b878acb946e0c",
+    "semantic_hash": ""
+  },
+  "Source/ShelfLife/Private/Puzzle/ShelfLifeCrank.cpp": {
+    "mtime": 1795821587.3086402,
+    "seen": 1795825006.0867977,
+    "ast_hash": "7fffffb0dca20f1486264ba31699b72d",
+    "semantic_hash": ""
+  },
+  "Source/ShelfLife/Private/Puzzle/ShelfLifeGate.cpp": {
+    "mtime": 1795821459.9594634,
+    "seen": 1795825006.0867987,
+    "ast_hash": "c0673c69d4a8229b7a45ee78260c8274",
+    "semantic_hash": ""
+  },
+  "Source/ShelfLife/Private/Puzzle/ShelfLifeGravityZone.cpp": {
+    "mtime": 1795821587.3169112,
+    "seen": 1795825006.0867994,
+    "ast_hash": "14d331f72bb5075afcaac70009c31d63",
+    "semantic_hash": ""
+  },
+  "Source/ShelfLife/Private/Puzzle/ShelfLifeKeyCabinet.cpp": {
+    "mtime": 1795821587.3199112,
+    "seen": 1795825006.0867999,
+    "ast_hash": "5142f3a868ccb386d3c4dbadbc1e332b",
+    "semantic_hash": ""
+  },
+  "Source/ShelfLife/Private/Puzzle/ShelfLifeLaserLever.cpp": {
+    "mtime": 1795830987.9896367,
+    "seen": 1795831441.554366,
+    "ast_hash": "56f2b4aeb472a506ec87046f1ca79e9f",
+    "semantic_hash": ""
+  },
+  "Source/ShelfLife/Private/Puzzle/ShelfLifeLaserTrap.cpp": {
+    "mtime": 1795821459.987522,
+    "seen": 1795825006.0868013,
+    "ast_hash": "3f6bc845fec94bd35ef50d5166a51117",
+    "semantic_hash": ""
+  },
+  "Source/ShelfLife/Private/Puzzle/ShelfLifePendulumBrake.cpp": {
+    "mtime": 1795830988.034505,
+    "seen": 1795831441.5544763,
+    "ast_hash": "147710f7125c0adc3db176326fe67957",
+    "semantic_hash": ""
+  },
+  "Source/ShelfLife/Private/Puzzle/ShelfLifeSafeDisplay.cpp": {
+    "mtime": 1795821459.9604666,
+    "seen": 1795825006.0868032,
+    "ast_hash": "6699b663f946eaf01a1a8d8dac58b820",
+    "semantic_hash": ""
+  },
+  "Source/ShelfLife/Private/Puzzle/ShelfLifeShutter.cpp": {
+    "mtime": 1795821605.8363936,
+    "seen": 1795825006.086804,
+    "ast_hash": "5ba8789c299e0f4699d7b73e1ed93695",
+    "semantic_hash": ""
+  },
+  "Source/ShelfLife/Private/Puzzle/ShelfLifeShutterHandle.cpp": {
+    "mtime": 1795830988.101581,
+    "seen": 1795831441.55469,
+    "ast_hash": "823e80c9f8b1221eb02a85e0fc93f05f",
+    "semantic_hash": ""
+  },
+  "Source/ShelfLife/Private/Puzzle/ShelfLifeTimeSpring.cpp": {
+    "mtime": 1795821459.9825218,
+    "seen": 1795825006.0868053,
+    "ast_hash": "9da97d868fdc3efb8de48a2a81351903",
+    "semantic_hash": ""
+  },
+  "Source/ShelfLife/Private/Puzzle/ShelfLifeWindingKey.cpp": {
+    "mtime": 1795821587.3479517,
+    "seen": 1795825006.086806,
+    "ast_hash": "6efcaf9977660788f88f424e1b9a95d3",
+    "semantic_hash": ""
+  },
+  "Source/ShelfLife/Private/ShelfLifeModule.cpp": {
+    "mtime": 1795821471.3066583,
+    "seen": 1795825006.0868068,
+    "ast_hash": "e01a4c15deece5127147a3ce5c0f1ab4",
+    "semantic_hash": ""
+  },
+  "Source/ShelfLife/Private/Time/ShelfLifeRewindComponent.cpp": {
+    "mtime": 1795821460.0286372,
+    "seen": 1795825006.0868075,
+    "ast_hash": "e38d19d42b18f455754ed839f29f2e0a",
+    "semantic_hash": ""
+  },
+  "Source/ShelfLife/Private/Time/ShelfLifeTimePowers.cpp": {
+    "mtime": 1795830988.1672518,
+    "seen": 1795831441.555097,
+    "ast_hash": "82dc64fccdfa3032387678403a8a6ff7",
+    "semantic_hash": ""
+  },
+  "Source/ShelfLife/Private/UI/SShelfLifeHUD.cpp": {
+    "mtime": 1795830988.2062888,
+    "seen": 1795831441.5550992,
+    "ast_hash": "c80375ec20eb22911843d7f4c753ade4",
+    "semantic_hash": ""
+  },
+  "Source/ShelfLife/Private/UI/SShelfLifeHUD.h": {
+    "mtime": 1795821858.2082405,
+    "seen": 1795825006.0868096,
+    "ast_hash": "8077be839a30f634c844bc9f6658313e",
+    "semantic_hash": ""
+  },
+  "Source/ShelfLife/Private/UI/SShelfLifeRadial.cpp": {
+    "mtime": 1795821858.2082405,
+    "seen": 1795825006.0868106,
+    "ast_hash": "ebd1b9dfd87fb2eec6a4de3783e7e99d",
+    "semantic_hash": ""
+  },
+  "Source/ShelfLife/Private/UI/SShelfLifeRadial.h": {
+    "mtime": 1795821858.2082405,
+    "seen": 1795825006.0868113,
+    "ast_hash": "4183e77f5edcfd695f473f036bf2505c",
+    "semantic_hash": ""
+  },
+  "Source/ShelfLife/Private/UI/ShelfLifeHUDStyle.h": {
+    "mtime": 1795821824.079494,
+    "seen": 1795825006.0868123,
+    "ast_hash": "414f48c69691bf3bab970cbefce76abf",
+    "semantic_hash": ""
+  },
+  "Source/ShelfLife/Private/Watchwork/ShelfLifeLenslingCamera.cpp": {
+    "mtime": 1795821587.3639667,
+    "seen": 1795825006.0868127,
+    "ast_hash": "eabff6089121090f12e0feafe7eed6a9",
+    "semantic_hash": ""
+  },
+  "Source/ShelfLife/Private/Watchwork/ShelfLifeSensorPuck.cpp": {
+    "mtime": 1795821587.3759663,
+    "seen": 1795825006.0868137,
+    "ast_hash": "f29216eba63797ddf4da97a0450e79f8",
+    "semantic_hash": ""
+  },
+  "Source/ShelfLife/Private/Watchwork/ShelfLifeStealthLibrary.cpp": {
+    "mtime": 1795821459.9358518,
+    "seen": 1795825006.0868142,
+    "ast_hash": "e7b99287a6dd208ba5e1ceb1a636416e",
+    "semantic_hash": ""
+  },
+  "Source/ShelfLife/Private/Watchwork/ShelfLifeTremorMat.cpp": {
+    "mtime": 1795821587.3829694,
+    "seen": 1795825006.086815,
+    "ast_hash": "ac743ae88fe16664c1f99ecdaf25f231",
+    "semantic_hash": ""
+  },
+  "Source/ShelfLife/Private/Watchwork/ShelfLifeWatchwork.cpp": {
+    "mtime": 1795830983.397256,
+    "seen": 1795831441.5559087,
+    "ast_hash": "70fad822103dd200c3ebad9086e08727",
+    "semantic_hash": ""
+  },
+  "Source/ShelfLife/Public/Characters/ShelfLifePipAbilityComponent.h": {
+    "mtime": 1795830987.6924765,
+    "seen": 1795831441.5559103,
+    "ast_hash": "186275e3078f1a1641764878160e8f39",
+    "semantic_hash": ""
+  },
+  "Source/ShelfLife/Public/Characters/ShelfLifeTockCharacter.h": {
+    "mtime": 1795821459.9318516,
+    "seen": 1795825006.0868177,
+    "ast_hash": "895824ff84009ba8d1566031e8472e31",
+    "semantic_hash": ""
+  },
+  "Source/ShelfLife/Public/Characters/ShelfLifeWindUpDecoy.h": {
+    "mtime": 1795822781.378836,
+    "seen": 1795825006.086819,
+    "ast_hash": "231f663ea9bc16b87422d3f428c9db64",
+    "semantic_hash": ""
+  },
+  "Source/ShelfLife/Public/Coop/ShelfLifeCoopDirector.h": {
+    "mtime": 1795822714.2023394,
+    "seen": 1795825006.0868194,
+    "ast_hash": "cf52544afbc964802fd97b19993b7239",
+    "semantic_hash": ""
+  },
+  "Source/ShelfLife/Public/Coop/ShelfLifeInputConfig.h": {
+    "mtime": 1795821896.1912937,
+    "seen": 1795825006.0868204,
+    "ast_hash": "da4d2937e9f18bf0414b9c01ff2bf19f",
+    "semantic_hash": ""
+  },
+  "Source/ShelfLife/Public/FX/ShelfLifeFX.h": {
+    "mtime": 1795821459.933853,
+    "seen": 1795825006.086821,
+    "ast_hash": "2202994765a39c3d5aa664788f63ad72",
+    "semantic_hash": ""
+  },
+  "Source/ShelfLife/Public/Interaction/ShelfLifeInteractable.h": {
+    "mtime": 1795821553.412455,
+    "seen": 1795825006.0868218,
+    "ast_hash": "802f4566db29ce779e056688a80ca665",
+    "semantic_hash": ""
+  },
+  "Source/ShelfLife/Public/Interaction/ShelfLifeInteractorComponent.h": {
+    "mtime": 1795821459.9262612,
+    "seen": 1795825006.0868227,
+    "ast_hash": "d16e120685aed66c6a8628fa53348cad",
+    "semantic_hash": ""
+  },
+  "Source/ShelfLife/Public/Presentation/ShelfLifeCameraRigComponent.h": {
+    "mtime": 1795821964.3778863,
+    "seen": 1795825006.0868232,
+    "ast_hash": "2022496465102190a05e92a1fe1c2031",
+    "semantic_hash": ""
+  },
+  "Source/ShelfLife/Public/Presentation/ShelfLifeFaceAnimatorComponent.h": {
+    "mtime": 1795822179.0571995,
+    "seen": 1795825006.086824,
+    "ast_hash": "44a3944fc014ecf3f4efc6dda651e0bb",
+    "semantic_hash": ""
+  },
+  "Source/ShelfLife/Public/Presentation/ShelfLifeMusicComponent.h": {
+    "mtime": 1795821919.5914192,
+    "seen": 1795825006.0868247,
+    "ast_hash": "a89bedb2cd5b19e5ba8ffc560d7ed713",
+    "semantic_hash": ""
+  },
+  "Source/ShelfLife/Public/Puzzle/ShelfLifeCrank.h": {
+    "mtime": 1795821553.413455,
+    "seen": 1795825006.0868251,
+    "ast_hash": "6427864fff2137c695bdfbaf57a27b06",
+    "semantic_hash": ""
+  },
+  "Source/ShelfLife/Public/Puzzle/ShelfLifeGate.h": {
+    "mtime": 1795821459.9172611,
+    "seen": 1795825006.086826,
+    "ast_hash": "5a3496c3359cd2ce847b88e82885ad69",
+    "semantic_hash": ""
+  },
+  "Source/ShelfLife/Public/Puzzle/ShelfLifeGravityZone.h": {
+    "mtime": 1795821459.9298532,
+    "seen": 1795825006.086827,
+    "ast_hash": "3724d5dbc1241d3b46760d09b3e259b6",
+    "semantic_hash": ""
+  },
+  "Source/ShelfLife/Public/Puzzle/ShelfLifeKeyCabinet.h": {
+    "mtime": 1795821553.413455,
+    "seen": 1795825006.0868278,
+    "ast_hash": "440de14574edbf492f1c0f851be01be1",
+    "semantic_hash": ""
+  },
+  "Source/ShelfLife/Public/Puzzle/ShelfLifeLaserLever.h": {
+    "mtime": 1795821553.413455,
+    "seen": 1795825006.0868285,
+    "ast_hash": "3d85797d6c248965f1905c0770518687",
+    "semantic_hash": ""
+  },
+  "Source/ShelfLife/Public/Puzzle/ShelfLifeLaserTrap.h": {
+    "mtime": 1795821459.919261,
+    "seen": 1795825006.0868297,
+    "ast_hash": "5ac199ede11f833a2d33d9e349ac31b1",
+    "semantic_hash": ""
+  },
+  "Source/ShelfLife/Public/Puzzle/ShelfLifePendulumBrake.h": {
+    "mtime": 1795821553.4144554,
+    "seen": 1795825006.0868304,
+    "ast_hash": "cfe622c858230db9ee2e86dbe912d2ac",
+    "semantic_hash": ""
+  },
+  "Source/ShelfLife/Public/Puzzle/ShelfLifeSafeDisplay.h": {
+    "mtime": 1795821459.916261,
+    "seen": 1795825006.086831,
+    "ast_hash": "6438971c4273f59e72904b8ecc5ffa4f",
+    "semantic_hash": ""
+  },
+  "Source/ShelfLife/Public/Puzzle/ShelfLifeShutter.h": {
+    "mtime": 1795821553.4144554,
+    "seen": 1795825006.0868318,
+    "ast_hash": "a8fbb1d0d1e400971b0203090898a91a",
+    "semantic_hash": ""
+  },
+  "Source/ShelfLife/Public/Puzzle/ShelfLifeShutterHandle.h": {
+    "mtime": 1795821553.4144554,
+    "seen": 1795825006.0868323,
+    "ast_hash": "0069e8ea3c650f5f1cde343edfc43410",
+    "semantic_hash": ""
+  },
+  "Source/ShelfLife/Public/Puzzle/ShelfLifeTimeSpring.h": {
+    "mtime": 1795821459.9202614,
+    "seen": 1795825006.0868335,
+    "ast_hash": "b043c6416b7e1de567add27a3881466b",
+    "semantic_hash": ""
+  },
+  "Source/ShelfLife/Public/Puzzle/ShelfLifeWindingKey.h": {
+    "mtime": 1795821553.4154553,
+    "seen": 1795825006.086834,
+    "ast_hash": "651c9e57d0a3cef6e091682b802a892a",
+    "semantic_hash": ""
+  },
+  "Source/ShelfLife/Public/ShelfLifeColors.h": {
+    "mtime": 1795821471.3617039,
+    "seen": 1795825006.0868347,
+    "ast_hash": "cd6955047c62c1acc348e1cc5d8c2f24",
+    "semantic_hash": ""
+  },
+  "Source/ShelfLife/Public/ShelfLifeLog.h": {
+    "mtime": 1795821471.2918923,
+    "seen": 1795825006.0868351,
+    "ast_hash": "a5b7bf34a03719eff29785fbd9083d45",
+    "semantic_hash": ""
+  },
+  "Source/ShelfLife/Public/Time/ShelfLifeRewindComponent.h": {
+    "mtime": 1795821459.932853,
+    "seen": 1795825006.0868359,
+    "ast_hash": "b41fea1d487add096b878301544db683",
+    "semantic_hash": ""
+  },
+  "Source/ShelfLife/Public/Time/ShelfLifeTimePowers.h": {
+    "mtime": 1795821553.4154553,
+    "seen": 1795825006.0868368,
+    "ast_hash": "f3266b76a1a80c292396c28ec0c41c92",
+    "semantic_hash": ""
+  },
+  "Source/ShelfLife/Public/Watchwork/ShelfLifeLenslingCamera.h": {
+    "mtime": 1795821553.4204552,
+    "seen": 1795825006.0868375,
+    "ast_hash": "1d35ab31e4a4c3e663528ca1225b4a09",
+    "semantic_hash": ""
+  },
+  "Source/ShelfLife/Public/Watchwork/ShelfLifeSensorPuck.h": {
+    "mtime": 1795821553.421454,
+    "seen": 1795825006.0868382,
+    "ast_hash": "4e20b100b28b7638f3d9e28246be77ba",
+    "semantic_hash": ""
+  },
+  "Source/ShelfLife/Public/Watchwork/ShelfLifeStealthLibrary.h": {
+    "mtime": 1795821483.0592885,
+    "seen": 1795825006.086839,
+    "ast_hash": "98710071eb489f1bc56be6243bb748aa",
+    "semantic_hash": ""
+  },
+  "Source/ShelfLife/Public/Watchwork/ShelfLifeTremorMat.h": {
+    "mtime": 1795821459.923262,
+    "seen": 1795825006.0868394,
+    "ast_hash": "0910450d4c7b68724d289df68cb383ed",
+    "semantic_hash": ""
+  },
+  "Source/ShelfLife/Public/Watchwork/ShelfLifeWatchwork.h": {
+    "mtime": 1795821553.425454,
+    "seen": 1795825006.0868404,
+    "ast_hash": "0b32ba15f61ba25963b88b8aac79ce49",
+    "semantic_hash": ""
+  },
+  "Source/ShelfLife/Public/Watchwork/ShelfLifeWatchworkTypes.h": {
+    "mtime": 1795822781.3989213,
+    "seen": 1795825006.086841,
+    "ast_hash": "28d20488a976762b58b1c19ce2f4691f",
+    "semantic_hash": ""
+  },
+  "Saved/Backups/smoke_baseline_v0_original/00_intro.png": {
+    "mtime": 1795820111.9755201,
+    "seen": 1795825006.087008,
+    "ast_hash": "031facc24f14a9ae8e4182a83d2203d5",
+    "semantic_hash": ""
+  },
+  "Saved/Backups/smoke_baseline_v0_original/00a_puck.png": {
+    "mtime": 1795820112.1748276,
+    "seen": 1795825006.087009,
+    "ast_hash": "f356d17e37d4a5d55a1d1ac7ead267db",
+    "semantic_hash": ""
+  },
+  "Saved/Backups/smoke_baseline_v0_original/01_player_view.png": {
+    "mtime": 1795820112.4857378,
+    "seen": 1795825006.08701,
+    "ast_hash": "d744002e8a7bbe96fe21813cead25aa1",
+    "semantic_hash": ""
+  },
+  "Saved/Backups/smoke_baseline_v0_original/01b_dialogue_hud.png": {
+    "mtime": 1795820112.889204,
+    "seen": 1795825006.0870106,
+    "ast_hash": "cb0686bfb78d767b640ec554176f48f3",
+    "semantic_hash": ""
+  },
+  "Saved/Backups/smoke_baseline_v0_original/02_overview.png": {
+    "mtime": 1795820112.78196,
+    "seen": 1795825006.0870113,
+    "ast_hash": "47b930517140f97180a1deaec735196b",
+    "semantic_hash": ""
+  },
+  "Saved/Backups/smoke_baseline_v0_original/03_toys.png": {
+    "mtime": 1795820113.7799845,
+    "seen": 1795825006.087012,
+    "ast_hash": "7727af6691b2ce9ba70df49caaf3bd70",
+    "semantic_hash": ""
+  },
+  "Saved/Backups/smoke_baseline_v0_original/04_carry.png": {
+    "mtime": 1795820115.0851462,
+    "seen": 1795825006.0870128,
+    "ast_hash": "269dd2db2174fdfed8236eba16c6e4e0",
+    "semantic_hash": ""
+  },
+  "Saved/Backups/smoke_baseline_v0_original/05_timelock.png": {
+    "mtime": 1795820116.48061,
+    "seen": 1795825006.087014,
+    "ast_hash": "940486dd5bd92338e37683ff472b20c2",
+    "semantic_hash": ""
+  },
+  "Saved/Backups/smoke_baseline_v0_original/06_rewind.png": {
+    "mtime": 1795820118.3628683,
+    "seen": 1795825006.0870144,
+    "ast_hash": "d49303548f86e2338e193f1291e9e262",
+    "semantic_hash": ""
+  },
+  "Saved/Backups/smoke_baseline_v0_original/07_stomp.png": {
+    "mtime": 1795820120.0068784,
+    "seen": 1795825006.0870154,
+    "ast_hash": "d5d1a3dcd18cfc385f1affb3dc6f7634",
+    "semantic_hash": ""
+  },
+  "Saved/Backups/smoke_baseline_v0_original/08_decoy.png": {
+    "mtime": 1795820121.6852903,
+    "seen": 1795825006.087016,
+    "ast_hash": "f12455fa7b07b3cd70d3fe21cb2f2dfa",
+    "semantic_hash": ""
+  },
+  "Saved/Backups/smoke_baseline_v0_original/09_dodge.png": {
+    "mtime": 1795820122.2060847,
+    "seen": 1795825006.087017,
+    "ast_hash": "6bf60a70de06fb6f03048fab9b5a68d4",
+    "semantic_hash": ""
+  },
+  "Saved/Backups/smoke_baseline_v0_original/10_puzzle.png": {
+    "mtime": 1795820123.2895613,
+    "seen": 1795825006.0870178,
+    "ast_hash": "d075091af2eeae26124b51c7299e57ea",
+    "semantic_hash": ""
+  },
+  "Saved/Backups/smoke_baseline_v0_original/11_escape.png": {
+    "mtime": 1795820124.6862385,
+    "seen": 1795825006.0870185,
+    "ast_hash": "032570a2ca31e2e7e5167329477f8486",
+    "semantic_hash": ""
+  },
+  "Saved/Backups/smoke_baseline_v0_original/12_gravity.png": {
+    "mtime": 1795820126.4842086,
+    "seen": 1795825006.0870192,
+    "ast_hash": "66e9b689694541ba5962d023a2118ac8",
+    "semantic_hash": ""
+  },
+  "Saved/Backups/smoke_baseline_v0_original/12b_puck.png": {
+    "mtime": 1795820126.841633,
+    "seen": 1795825006.0870197,
+    "ast_hash": "7aa66f26bd63d79ace363bc4ef1ac44e",
+    "semantic_hash": ""
+  },
+  "Saved/Backups/smoke_baseline_v0_original/13_lane1.png": {
+    "mtime": 1795820127.2783468,
+    "seen": 1795825006.0870206,
+    "ast_hash": "d7f0ab0fa1be6450954348c43a623a73",
+    "semantic_hash": ""
+  },
+  "Saved/Backups/smoke_baseline_v0_original/13_lane2.png": {
+    "mtime": 1795820127.678753,
+    "seen": 1795825006.0870218,
+    "ast_hash": "d0605198ec9e979033c3c906b91c20fd",
+    "semantic_hash": ""
+  },
+  "Saved/Backups/smoke_baseline_v0_original/13_lane3.png": {
+    "mtime": 1795820128.079987,
+    "seen": 1795825006.0870225,
+    "ast_hash": "bd8d6be1a6f7a221a41485e6c2589516",
+    "semantic_hash": ""
+  },
+  "Saved/Backups/smoke_baseline_v0_original/15_split.png": {
+    "mtime": 1795820130.792982,
+    "seen": 1795825006.0870233,
+    "ast_hash": "6ffd4163a7d63b41020834c9cf3af0f4",
+    "semantic_hash": ""
+  },
+  "Saved/Backups/smoke_baseline_v0_original/16_split_nofx.png": {
+    "mtime": 1795820132.2858582,
+    "seen": 1795825006.0870245,
+    "ast_hash": "f087ee6ad384563d2890a6749082a55b",
+    "semantic_hash": ""
+  },
+  "Saved/Backups/smoke_baseline_v0_original/17_split_nopp.png": {
+    "mtime": 1795820133.7783773,
+    "seen": 1795825006.0870252,
+    "ast_hash": "f9c8cedecc5b48ed476117222dc055ba",
+    "semantic_hash": ""
+  },
+  "Scripts/Build-Editor.ps1": {
+    "mtime": 1795831293.084672,
+    "seen": 1795831441.55131,
+    "ast_hash": "e7b88db0cac90fcc8f5a8a5052930fb4",
+    "semantic_hash": ""
+  }
+}

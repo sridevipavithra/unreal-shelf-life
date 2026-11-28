@@ -1,0 +1,31 @@
+{
+	"FileVersion": 3,
+	"Version": 1,
+	"VersionName": "1.0",
+	"FriendlyName": "Game Core",
+	"Description": "Reusable gameplay layer: CPU particle FX, screen effects, retargeted character visuals, time lock and rewind, swinging props, and editor pipeline helpers. Has no dependency on any game module.",
+	"Category": "Gameplay",
+	"CreatedBy": "Sridevi Anantha Narayanan",
+	"CanContainContent": false,
+	"IsBetaVersion": false,
+	"Installed": false,
+	"EnabledByDefault": true,
+	"Modules": [
+		{
+			"Name": "GameCore",
+			"Type": "Runtime",
+			"LoadingPhase": "Default"
+		},
+		{
+			"Name": "GameCoreEditor",
+			"Type": "Editor",
+			"LoadingPhase": "Default"
+		}
+	],
+	"Plugins": [
+		{
+			"Name": "IKRig",
+			"Enabled": true
+		}
+	]
+}
